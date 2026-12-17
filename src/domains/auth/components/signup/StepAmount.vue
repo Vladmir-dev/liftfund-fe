@@ -42,7 +42,7 @@ const setPreset = (amt: number) => {
             type="button" 
             @click="emit('update:currency', 'UGX'); if (targetAmount < 50000) emit('update:targetAmount', 1000000)"
             class="px-2.5 py-1 rounded-md transition-all cursor-pointer"
-            :class="currency === 'UGX' ? 'bg-white text-[#024731] shadow-xs' : 'text-slate-500 hover:text-slate-900'"
+            :class="currency === 'UGX' ? 'bg-white text-[#312e81] shadow-xs' : 'text-slate-500 hover:text-slate-900'"
           >
             UGX
           </button>
@@ -50,14 +50,14 @@ const setPreset = (amt: number) => {
             type="button" 
             @click="emit('update:currency', 'USD'); if (targetAmount > 100000) emit('update:targetAmount', 500)"
             class="px-2.5 py-1 rounded-md transition-all cursor-pointer"
-            :class="currency === 'USD' ? 'bg-white text-[#024731] shadow-xs' : 'text-slate-500 hover:text-slate-900'"
+            :class="currency === 'USD' ? 'bg-white text-[#312e81] shadow-xs' : 'text-slate-500 hover:text-slate-900'"
           >
             USD
           </button>
         </div>
       </div>
 
-      <div class="relative rounded-2xl border bg-white px-4 py-3 transition-all" :class="!amountValid ? 'border-red-500 ring-2 ring-red-500/10' : 'border-slate-200 focus-within:ring-2 focus-within:ring-[#024731] focus-within:border-transparent'">
+      <div class="relative rounded-2xl border bg-white px-4 py-3 transition-all" :class="!amountValid ? 'border-red-500 ring-2 ring-red-500/10' : 'border-slate-200 focus-within:ring-2 focus-within:ring-[#312e81] focus-within:border-transparent'">
         <label class="text-[10px] text-slate-400 font-bold uppercase tracking-wider block mb-1">Enter target goal amount</label>
         <div class="flex items-center">
           <span class="text-lg font-bold text-slate-400 mr-2">{{ currencySymbol }}</span>
@@ -75,15 +75,15 @@ const setPreset = (amt: number) => {
       
       <!-- Quick Amount Presets -->
       <div v-if="currency === 'UGX'" class="flex flex-wrap gap-2 mt-2.5">
-        <button type="button" @click="setPreset(500000)" class="text-xs px-2.5 py-1 rounded-full border border-slate-200 hover:border-[#024731] font-semibold text-slate-600 bg-white">500,000</button>
-        <button type="button" @click="setPreset(1000000)" class="text-xs px-2.5 py-1 rounded-full border border-slate-200 hover:border-[#024731] font-semibold text-slate-600 bg-white">1,000,000</button>
-        <button type="button" @click="setPreset(5000000)" class="text-xs px-2.5 py-1 rounded-full border border-slate-200 hover:border-[#024731] font-semibold text-slate-600 bg-white">5,000,000</button>
-        <button type="button" @click="setPreset(10000000)" class="text-xs px-2.5 py-1 rounded-full border border-slate-200 hover:border-[#024731] font-semibold text-slate-600 bg-white">10,000,000</button>
+        <button type="button" @click="setPreset(500000)" class="text-xs px-2.5 py-1 rounded-full border border-slate-200 hover:border-[#312e81] font-semibold text-slate-600 bg-white">500,000</button>
+        <button type="button" @click="setPreset(1000000)" class="text-xs px-2.5 py-1 rounded-full border border-slate-200 hover:border-[#312e81] font-semibold text-slate-600 bg-white">1,000,000</button>
+        <button type="button" @click="setPreset(5000000)" class="text-xs px-2.5 py-1 rounded-full border border-slate-200 hover:border-[#312e81] font-semibold text-slate-600 bg-white">5,000,000</button>
+        <button type="button" @click="setPreset(10000000)" class="text-xs px-2.5 py-1 rounded-full border border-slate-200 hover:border-[#312e81] font-semibold text-slate-600 bg-white">10,000,000</button>
       </div>
       <div v-else class="flex flex-wrap gap-2 mt-2.5">
-        <button type="button" @click="setPreset(500)" class="text-xs px-2.5 py-1 rounded-full border border-slate-200 hover:border-[#024731] font-semibold text-slate-600 bg-white">$500</button>
-        <button type="button" @click="setPreset(1500)" class="text-xs px-2.5 py-1 rounded-full border border-slate-200 hover:border-[#024731] font-semibold text-slate-600 bg-white">$1,500</button>
-        <button type="button" @click="setPreset(5000)" class="text-xs px-2.5 py-1 rounded-full border border-slate-200 hover:border-[#024731] font-semibold text-slate-600 bg-white">$5,000</button>
+        <button type="button" @click="setPreset(500)" class="text-xs px-2.5 py-1 rounded-full border border-slate-200 hover:border-[#312e81] font-semibold text-slate-600 bg-white">$500</button>
+        <button type="button" @click="setPreset(1500)" class="text-xs px-2.5 py-1 rounded-full border border-slate-200 hover:border-[#312e81] font-semibold text-slate-600 bg-white">$1,500</button>
+        <button type="button" @click="setPreset(5000)" class="text-xs px-2.5 py-1 rounded-full border border-slate-200 hover:border-[#312e81] font-semibold text-slate-600 bg-white">$5,000</button>
       </div>
 
       <!-- Error message if validation fails -->
@@ -97,7 +97,7 @@ const setPreset = (amt: number) => {
     <div class="bg-slate-50 border border-slate-100 rounded-2xl p-5 text-left mb-6">
       <div class="flex items-start justify-between">
         <div>
-          <span class="inline-block bg-[#edfce0] text-[#024731] text-[9px] font-black px-2 py-0.5 rounded-full mb-1 uppercase tracking-wider border border-[#bbf770]">
+          <span class="inline-block bg-[#e0e7ff] text-[#312e81] text-[9px] font-black px-2 py-0.5 rounded-full mb-1 uppercase tracking-wider border border-[#c7d2fe]">
             Recommended
           </span>
           <h4 class="text-sm font-bold text-slate-900 mb-0.5">Automated goal setting</h4>
@@ -107,7 +107,7 @@ const setPreset = (amt: number) => {
         </div>
         
         <!-- Switch toggle -->
-        <button @click="emit('update:useAutomatedGoal', !useAutomatedGoal)" class="w-11 h-6 rounded-full transition-colors relative focus:outline-none shrink-0 cursor-pointer" :class="useAutomatedGoal ? 'bg-[#024731]' : 'bg-slate-300'">
+        <button @click="emit('update:useAutomatedGoal', !useAutomatedGoal)" class="w-11 h-6 rounded-full transition-colors relative focus:outline-none shrink-0 cursor-pointer" :class="useAutomatedGoal ? 'bg-[#312e81]' : 'bg-slate-300'">
           <span class="w-5 h-5 bg-white rounded-full absolute top-0.5 transition-all shadow-sm" :class="useAutomatedGoal ? 'right-0.5' : 'left-0.5'"></span>
         </button>
       </div>

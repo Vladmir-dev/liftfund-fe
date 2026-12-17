@@ -137,7 +137,7 @@ const handleCopyLink = () => {
       </div>
       <button
         @click="handleCopyLink"
-        class="bg-[#024731] hover:bg-[#013424] text-white font-bold text-xs px-4 py-2 rounded-full shadow-xs flex items-center gap-1.5 cursor-pointer"
+        class="bg-[#312e81] hover:bg-[#1e1b4b] text-white font-bold text-xs px-4 py-2 rounded-full shadow-xs flex items-center gap-1.5 cursor-pointer"
       >
         <iconify-icon icon="ph:link-bold" class="text-sm"></iconify-icon>
         <span>Share Link</span>
@@ -151,7 +151,7 @@ const handleCopyLink = () => {
         type="text" 
         v-model="searchQuery" 
         placeholder="Search supporters by name or message..." 
-        class="w-full pl-11 pr-11 py-3 bg-slate-50 border border-slate-200/80 rounded-2xl text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#024731] focus:bg-white transition-all"
+        class="w-full pl-11 pr-11 py-3 bg-slate-50 border border-slate-200/80 rounded-2xl text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#312e81] focus:bg-white transition-all"
       />
     </div>
 
@@ -184,12 +184,12 @@ const handleCopyLink = () => {
     <div v-if="activeSubTab === 'opportunities'" class="flex flex-col gap-6">
       
       <!-- Connect Contacts Card -->
-      <div class="bg-[#edfce0] border border-[#bbf770] rounded-3xl p-6 text-center flex flex-col items-center shadow-xs">
+      <div class="bg-[#e0e7ff] border border-[#c7d2fe] rounded-3xl p-6 text-center flex flex-col items-center shadow-xs">
         <div class="flex items-center gap-1.5 mb-3">
-          <div class="w-8 h-8 rounded-full bg-emerald-200/50 flex items-center justify-center text-[#024731]">
+          <div class="w-8 h-8 rounded-full bg-indigo-200/50 flex items-center justify-center text-[#312e81]">
             <iconify-icon icon="ph:heart-bold" class="text-sm"></iconify-icon>
           </div>
-          <div class="w-10 h-10 rounded-full bg-[#024731] flex items-center justify-center text-white font-bold border-2 border-white -ml-2.5">
+          <div class="w-10 h-10 rounded-full bg-[#312e81] flex items-center justify-center text-white font-bold border-2 border-white -ml-2.5">
             <iconify-icon icon="ph:users-bold" class="text-base"></iconify-icon>
           </div>
         </div>
@@ -197,7 +197,7 @@ const handleCopyLink = () => {
         <p class="text-[11px] text-slate-600 max-w-sm leading-relaxed mb-4 font-semibold">
           Share your campaign with family, colleagues, and social networks to kickstart donations.
         </p>
-        <button @click="handleCopyLink" class="bg-[#024731] hover:bg-[#013424] text-white font-bold text-xs px-6 py-2.5 rounded-full transition-all shadow-md cursor-pointer">
+        <button @click="handleCopyLink" class="bg-[#312e81] hover:bg-[#1e1b4b] text-white font-bold text-xs px-6 py-2.5 rounded-full transition-all shadow-md cursor-pointer">
           Copy Campaign Link
         </button>
       </div>
@@ -217,7 +217,7 @@ const handleCopyLink = () => {
         <div class="flex flex-col gap-2.5">
           <div @click="handleCopyLink" class="bg-white border border-slate-100 rounded-2xl p-4 flex items-center justify-between hover:shadow-md transition-all cursor-pointer group">
             <div class="flex items-center gap-3">
-              <iconify-icon icon="ph:chat-text-bold" class="text-emerald-700 text-base"></iconify-icon>
+              <iconify-icon icon="ph:chat-text-bold" class="text-indigo-700 text-base"></iconify-icon>
               <span class="text-xs font-bold text-slate-700">Send in WhatsApp or SMS</span>
             </div>
             <iconify-icon icon="ph:caret-right-bold" class="text-slate-400 text-sm group-hover:translate-x-0.5 transition-transform"></iconify-icon>
@@ -225,7 +225,7 @@ const handleCopyLink = () => {
 
           <div @click="handleCopyLink" class="bg-white border border-slate-100 rounded-2xl p-4 flex items-center justify-between hover:shadow-md transition-all cursor-pointer group">
             <div class="flex items-center gap-3">
-              <iconify-icon icon="ph:envelope-bold" class="text-emerald-700 text-base"></iconify-icon>
+              <iconify-icon icon="ph:envelope-bold" class="text-indigo-700 text-base"></iconify-icon>
               <span class="text-xs font-bold text-slate-700">Send via Email</span>
             </div>
             <iconify-icon icon="ph:caret-right-bold" class="text-slate-400 text-sm group-hover:translate-x-0.5 transition-transform"></iconify-icon>
@@ -263,7 +263,7 @@ const handleCopyLink = () => {
       </div>
 
       <div v-if="isLoadingDonations" class="p-8 text-center bg-white rounded-3xl border border-slate-100">
-        <span class="h-6 w-6 border-2 border-[#024731] border-t-transparent rounded-full animate-spin inline-block mb-2"></span>
+        <span class="h-6 w-6 border-2 border-[#312e81] border-t-transparent rounded-full animate-spin inline-block mb-2"></span>
         <p class="text-xs font-bold text-slate-500">Loading supporters...</p>
       </div>
 
@@ -274,7 +274,7 @@ const handleCopyLink = () => {
           class="bg-white border border-slate-100 rounded-2xl p-4 shadow-xs flex items-start justify-between gap-3"
         >
           <div class="flex items-start gap-3">
-            <div class="w-10 h-10 rounded-full bg-emerald-50 text-[#024731] flex items-center justify-center font-bold text-sm shrink-0">
+            <div class="w-10 h-10 rounded-full bg-indigo-50 text-[#312e81] flex items-center justify-center font-bold text-sm shrink-0">
               {{ donation.isAnonymous ? 'A' : getDonorName(donation).charAt(0).toUpperCase() }}
             </div>
             <div>
@@ -295,7 +295,7 @@ const handleCopyLink = () => {
               class="text-[9px] font-bold uppercase tracking-wide bg-amber-100 text-amber-700 px-1.5 py-0.5 rounded-full">
               Pending
             </span>
-            <span class="font-black text-sm text-[#024731]">
+            <span class="font-black text-sm text-[#312e81]">
               {{ donation.currency || currency }} {{ Number(donation.amount).toLocaleString() }}
             </span>
           </div>
@@ -310,7 +310,7 @@ const handleCopyLink = () => {
         </p>
         <button
           @click="handleCopyLink"
-          class="bg-[#024731] hover:bg-[#013424] text-white font-bold text-xs px-5 py-2.5 rounded-full shadow-xs cursor-pointer"
+          class="bg-[#312e81] hover:bg-[#1e1b4b] text-white font-bold text-xs px-5 py-2.5 rounded-full shadow-xs cursor-pointer"
         >
           Share Fundraiser
         </button>

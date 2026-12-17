@@ -231,13 +231,13 @@ const unsubscribeAll = () => {
           <div class="flex-1">
             <span class="text-[10px] text-slate-400 font-bold uppercase tracking-wider block mb-1">Name</span>
             <div v-if="isEditingName" class="flex gap-2 max-w-sm mt-1.5">
-              <input type="text" v-model="inputName" class="px-3 py-1.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-[#024731] flex-1 font-semibold" />
-              <button @click="saveName" class="px-3 py-1.5 bg-[#024731] hover:bg-[#013424] text-white font-bold text-xs rounded-lg cursor-pointer transition-all">Save</button>
+              <input type="text" v-model="inputName" class="px-3 py-1.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-[#312e81] flex-1 font-semibold" />
+              <button @click="saveName" class="px-3 py-1.5 bg-[#312e81] hover:bg-[#1e1b4b] text-white font-bold text-xs rounded-lg cursor-pointer transition-all">Save</button>
               <button @click="isEditingName = false" class="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold text-xs rounded-lg cursor-pointer">Cancel</button>
             </div>
             <span v-else class="text-sm font-bold text-slate-800 leading-snug">{{ authStore.user.name }}</span>
           </div>
-          <button v-if="!isEditingName" @click="isEditingName = true" class="px-4 py-2 border border-slate-200 hover:border-[#024731] hover:bg-slate-50 font-bold text-xs rounded-xl transition-all text-slate-700 cursor-pointer">
+          <button v-if="!isEditingName" @click="isEditingName = true" class="px-4 py-2 border border-slate-200 hover:border-[#312e81] hover:bg-slate-50 font-bold text-xs rounded-xl transition-all text-slate-700 cursor-pointer">
             Edit
           </button>
         </div>
@@ -250,13 +250,13 @@ const unsubscribeAll = () => {
               <iconify-icon icon="lucide:info" class="text-slate-400 text-xs"></iconify-icon>
             </div>
             <div v-if="isEditingPhone" class="flex gap-2 max-w-sm mt-1.5">
-              <input type="text" v-model="phoneVal" placeholder="+1 (555) 000-0000" class="px-3 py-1.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-[#024731] flex-1 font-semibold" />
-              <button @click="savePhone" class="px-3 py-1.5 bg-[#024731] hover:bg-[#013424] text-white font-bold text-xs rounded-lg cursor-pointer transition-all">Save</button>
+              <input type="text" v-model="phoneVal" placeholder="+1 (555) 000-0000" class="px-3 py-1.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-[#312e81] flex-1 font-semibold" />
+              <button @click="savePhone" class="px-3 py-1.5 bg-[#312e81] hover:bg-[#1e1b4b] text-white font-bold text-xs rounded-lg cursor-pointer transition-all">Save</button>
               <button @click="isEditingPhone = false" class="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold text-xs rounded-lg cursor-pointer">Cancel</button>
             </div>
             <span v-else class="text-sm font-bold text-slate-800 leading-snug">{{ phoneVal || 'No phone number' }}</span>
           </div>
-          <button v-if="!isEditingPhone" @click="isEditingPhone = true" class="px-4 py-2 border border-slate-200 hover:border-[#024731] hover:bg-slate-50 font-bold text-xs rounded-xl transition-all text-slate-700 cursor-pointer">
+          <button v-if="!isEditingPhone" @click="isEditingPhone = true" class="px-4 py-2 border border-slate-200 hover:border-[#312e81] hover:bg-slate-50 font-bold text-xs rounded-xl transition-all text-slate-700 cursor-pointer">
             {{ phoneVal ? 'Edit' : 'Add' }}
           </button>
         </div>
@@ -288,13 +288,13 @@ const unsubscribeAll = () => {
           <div class="flex-1">
             <span class="text-[10px] text-slate-400 font-bold uppercase tracking-wider block mb-1">Birthday</span>
             <div v-if="isEditingBirthday" class="flex gap-2 max-w-sm mt-1.5">
-              <input type="date" v-model="birthdayVal" class="px-3 py-1.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-[#024731] flex-1 font-semibold" />
-              <button @click="saveBirthday" class="px-3 py-1.5 bg-[#024731] hover:bg-[#013424] text-white font-bold text-xs rounded-lg cursor-pointer transition-all">Save</button>
+              <input type="date" v-model="birthdayVal" class="px-3 py-1.5 rounded-lg border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-[#312e81] flex-1 font-semibold" />
+              <button @click="saveBirthday" class="px-3 py-1.5 bg-[#312e81] hover:bg-[#1e1b4b] text-white font-bold text-xs rounded-lg cursor-pointer transition-all">Save</button>
               <button @click="isEditingBirthday = false" class="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold text-xs rounded-lg cursor-pointer">Cancel</button>
             </div>
             <span v-else class="text-sm font-bold text-slate-800 leading-snug">{{ birthdayVal || 'Add your birthday' }}</span>
           </div>
-          <button v-if="!isEditingBirthday" @click="isEditingBirthday = true" class="px-4 py-2 border border-slate-200 hover:border-[#024731] hover:bg-slate-50 font-bold text-xs rounded-xl transition-all text-slate-700 cursor-pointer">
+          <button v-if="!isEditingBirthday" @click="isEditingBirthday = true" class="px-4 py-2 border border-slate-200 hover:border-[#312e81] hover:bg-slate-50 font-bold text-xs rounded-xl transition-all text-slate-700 cursor-pointer">
             Edit
           </button>
         </div>
@@ -350,7 +350,7 @@ const unsubscribeAll = () => {
               <p class="text-slate-400 text-[11px] leading-relaxed mt-0.5">Get an email when you are sent a message on HelpFund.</p>
             </div>
             <!-- Custom Toggle Switch -->
-            <button @click="messageNotif = !messageNotif" :class="messageNotif ? 'bg-emerald-600' : 'bg-slate-300'" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none">
+            <button @click="messageNotif = !messageNotif" :class="messageNotif ? 'bg-indigo-600' : 'bg-slate-300'" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none">
               <span :class="messageNotif ? 'translate-x-5' : 'translate-x-0'" class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out"></span>
             </button>
           </div>
@@ -368,7 +368,7 @@ const unsubscribeAll = () => {
                 <h4 class="text-xs sm:text-sm font-bold text-slate-800">Tips and updates</h4>
                 <p class="text-slate-400 text-[11px] leading-relaxed mt-0.5">Coaching to help you share your cause and reach your goal.</p>
               </div>
-              <button @click="tipsNotif = !tipsNotif" :class="tipsNotif ? 'bg-emerald-600' : 'bg-slate-300'" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none">
+              <button @click="tipsNotif = !tipsNotif" :class="tipsNotif ? 'bg-indigo-600' : 'bg-slate-300'" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none">
                 <span :class="tipsNotif ? 'translate-x-5' : 'translate-x-0'" class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out"></span>
               </button>
             </div>
@@ -384,7 +384,7 @@ const unsubscribeAll = () => {
                   <h4 class="text-xs sm:text-sm font-bold text-slate-800">Urgent causes</h4>
                   <p class="text-slate-400 text-[11px] leading-relaxed mt-0.5">Support critical causes based on what you care about.</p>
                 </div>
-                <button @click="urgentNotif = !urgentNotif" :class="urgentNotif ? 'bg-emerald-600' : 'bg-slate-300'" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none">
+                <button @click="urgentNotif = !urgentNotif" :class="urgentNotif ? 'bg-indigo-600' : 'bg-slate-300'" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none">
                   <span :class="urgentNotif ? 'translate-x-5' : 'translate-x-0'" class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out"></span>
                 </button>
               </div>
@@ -394,7 +394,7 @@ const unsubscribeAll = () => {
                   <h4 class="text-xs sm:text-sm font-bold text-slate-800">More ways to donate</h4>
                   <p class="text-slate-400 text-[11px] leading-relaxed mt-0.5">Discover causes you might want to support.</p>
                 </div>
-                <button @click="moreWaysNotif = !moreWaysNotif" :class="moreWaysNotif ? 'bg-emerald-600' : 'bg-slate-300'" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none">
+                <button @click="moreWaysNotif = !moreWaysNotif" :class="moreWaysNotif ? 'bg-indigo-600' : 'bg-slate-300'" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none">
                   <span :class="moreWaysNotif ? 'translate-x-5' : 'translate-x-0'" class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out"></span>
                 </button>
               </div>
@@ -411,7 +411,7 @@ const unsubscribeAll = () => {
                   <h4 class="text-xs sm:text-sm font-bold text-slate-800">Updates and announcements</h4>
                   <p class="text-slate-400 text-[11px] leading-relaxed mt-0.5">General updates from HelpFund.</p>
                 </div>
-                <button @click="updatesNotif = !updatesNotif" :class="updatesNotif ? 'bg-emerald-600' : 'bg-slate-300'" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none">
+                <button @click="updatesNotif = !updatesNotif" :class="updatesNotif ? 'bg-indigo-600' : 'bg-slate-300'" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none">
                   <span :class="updatesNotif ? 'translate-x-5' : 'translate-x-0'" class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out"></span>
                 </button>
               </div>
@@ -421,7 +421,7 @@ const unsubscribeAll = () => {
                   <h4 class="text-xs sm:text-sm font-bold text-slate-800">Research participation opportunities</h4>
                   <p class="text-slate-400 text-[11px] leading-relaxed mt-0.5">Make HelpFund better by sharing your opinion.</p>
                 </div>
-                <button @click="researchNotif = !researchNotif" :class="researchNotif ? 'bg-emerald-600' : 'bg-slate-300'" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none">
+                <button @click="researchNotif = !researchNotif" :class="researchNotif ? 'bg-indigo-600' : 'bg-slate-300'" class="relative inline-flex h-6 w-11 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none">
                   <span :class="researchNotif ? 'translate-x-5' : 'translate-x-0'" class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out"></span>
                 </button>
               </div>
@@ -443,14 +443,14 @@ const unsubscribeAll = () => {
           </div>
           <button
             @click="showAddPaymentModal = true"
-            class="px-4 py-2 bg-[#024731] hover:bg-[#013424] text-white font-bold text-xs rounded-xl shadow-xs transition flex items-center gap-1.5 cursor-pointer">
+            class="px-4 py-2 bg-[#312e81] hover:bg-[#1e1b4b] text-white font-bold text-xs rounded-xl shadow-xs transition flex items-center gap-1.5 cursor-pointer">
             <iconify-icon icon="ph:plus-bold" class="text-sm"></iconify-icon>
             <span>Add Method</span>
           </button>
         </div>
 
         <div v-if="isLoadingPaymentMethods" class="p-8 text-center">
-          <span class="h-6 w-6 border-2 border-[#024731] border-t-transparent rounded-full animate-spin inline-block mb-1"></span>
+          <span class="h-6 w-6 border-2 border-[#312e81] border-t-transparent rounded-full animate-spin inline-block mb-1"></span>
           <p class="text-xs text-slate-400 font-medium">Loading saved methods...</p>
         </div>
 
@@ -459,20 +459,20 @@ const unsubscribeAll = () => {
             v-for="pm in savedPaymentMethods"
             :key="pm.id"
             class="p-4 rounded-2xl border bg-white flex items-center justify-between gap-4 transition shadow-xs"
-            :class="pm.isDefault ? 'border-[#024731] bg-[#edfce0]/20' : 'border-slate-150'">
+            :class="pm.isDefault ? 'border-[#312e81] bg-[#e0e7ff]/20' : 'border-slate-150'">
             
             <div class="flex items-center gap-3.5">
               <div class="w-11 h-11 rounded-2xl bg-slate-100 border border-slate-200/80 flex items-center justify-center text-xl shrink-0">
                 <iconify-icon
                   :icon="pm.provider === 'card' ? 'ph:credit-card-bold' : 'ph:device-mobile-bold'"
-                  :class="pm.provider === 'card' ? 'text-indigo-600' : 'text-emerald-700'"
+                  :class="pm.provider === 'card' ? 'text-indigo-600' : 'text-indigo-700'"
                 ></iconify-icon>
               </div>
               <div>
                 <div class="flex items-center gap-2">
                   <span class="font-bold text-xs text-slate-900 capitalize">{{ pm.cardBrand || pm.provider }}</span>
                   <span v-if="pm.last4" class="font-mono text-xs text-slate-500 font-bold">&bull;&bull;&bull;&bull; {{ pm.last4 }}</span>
-                  <span v-if="pm.isDefault" class="text-[9px] font-black uppercase px-2 py-0.5 rounded-full bg-[#024731] text-white">
+                  <span v-if="pm.isDefault" class="text-[9px] font-black uppercase px-2 py-0.5 rounded-full bg-[#312e81] text-white">
                     Default
                   </span>
                 </div>
@@ -484,7 +484,7 @@ const unsubscribeAll = () => {
               <button
                 v-if="!pm.isDefault"
                 @click="handleSetDefault(pm)"
-                class="px-3 py-1.5 text-[11px] font-bold text-slate-600 hover:text-[#024731] hover:bg-[#edfce0] rounded-xl transition cursor-pointer">
+                class="px-3 py-1.5 text-[11px] font-bold text-slate-600 hover:text-[#312e81] hover:bg-[#e0e7ff] rounded-xl transition cursor-pointer">
                 Make Default
               </button>
               <button
@@ -516,7 +516,7 @@ const unsubscribeAll = () => {
         
         <div class="flex items-center justify-between border-b border-slate-100 pb-3">
           <div class="flex items-center gap-2.5">
-            <div class="w-9 h-9 rounded-full bg-emerald-50 text-[#024731] flex items-center justify-center text-lg">
+            <div class="w-9 h-9 rounded-full bg-indigo-50 text-[#312e81] flex items-center justify-center text-lg">
               <iconify-icon icon="ph:credit-card-bold"></iconify-icon>
             </div>
             <div>
@@ -542,7 +542,7 @@ const unsubscribeAll = () => {
               type="button"
               @click="newProvider = 'card'; newBrand = 'Visa'"
               class="py-2.5 px-3 rounded-xl border text-xs font-bold transition flex items-center justify-center gap-1.5 cursor-pointer"
-              :class="newProvider === 'card' ? 'bg-[#edfce0] border-[#024731] text-[#024731]' : 'border-slate-200 text-slate-600 hover:bg-slate-50'">
+              :class="newProvider === 'card' ? 'bg-[#e0e7ff] border-[#312e81] text-[#312e81]' : 'border-slate-200 text-slate-600 hover:bg-slate-50'">
               <iconify-icon icon="ph:credit-card-bold" class="text-sm"></iconify-icon>
               <span>Debit / Credit Card</span>
             </button>
@@ -550,7 +550,7 @@ const unsubscribeAll = () => {
               type="button"
               @click="newProvider = 'mobilemoney'; newBrand = 'MTN MoMo'"
               class="py-2.5 px-3 rounded-xl border text-xs font-bold transition flex items-center justify-center gap-1.5 cursor-pointer"
-              :class="newProvider === 'mobilemoney' ? 'bg-[#edfce0] border-[#024731] text-[#024731]' : 'border-slate-200 text-slate-600 hover:bg-slate-50'">
+              :class="newProvider === 'mobilemoney' ? 'bg-[#e0e7ff] border-[#312e81] text-[#312e81]' : 'border-slate-200 text-slate-600 hover:bg-slate-50'">
               <iconify-icon icon="ph:device-mobile-bold" class="text-sm"></iconify-icon>
               <span>Mobile Money</span>
             </button>
@@ -562,14 +562,14 @@ const unsubscribeAll = () => {
             <select
               v-if="newProvider === 'card'"
               v-model="newBrand"
-              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#024731]">
+              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#312e81]">
               <option value="Visa">Visa</option>
               <option value="Mastercard">Mastercard</option>
             </select>
             <select
               v-else
               v-model="newBrand"
-              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#024731]">
+              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#312e81]">
               <option value="MTN MoMo">MTN Mobile Money</option>
               <option value="Airtel Money">Airtel Money</option>
             </select>
@@ -586,7 +586,7 @@ const unsubscribeAll = () => {
               maxlength="4"
               required
               placeholder="e.g. 4242"
-              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-mono font-bold focus:outline-none focus:ring-2 focus:ring-[#024731]"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-mono font-bold focus:outline-none focus:ring-2 focus:ring-[#312e81]"
             />
           </div>
 
@@ -597,13 +597,13 @@ const unsubscribeAll = () => {
               type="email"
               v-model="newEmail"
               placeholder="billing@example.com"
-              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#024731]"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#312e81]"
             />
           </div>
 
           <!-- Default checkbox -->
           <label class="flex items-center gap-2 text-xs font-bold text-slate-700 cursor-pointer pt-1">
-            <input type="checkbox" v-model="newIsDefault" class="rounded text-[#024731] focus:ring-[#024731]" />
+            <input type="checkbox" v-model="newIsDefault" class="rounded text-[#312e81] focus:ring-[#312e81]" />
             <span>Set as default payment method</span>
           </label>
 
@@ -618,7 +618,7 @@ const unsubscribeAll = () => {
             <button
               type="submit"
               :disabled="isAddingMethod || !newLast4.trim()"
-              class="py-2.5 px-4 rounded-xl bg-[#024731] hover:bg-[#013424] disabled:opacity-50 text-white text-xs font-bold transition shadow-sm flex items-center justify-center gap-1.5 cursor-pointer">
+              class="py-2.5 px-4 rounded-xl bg-[#312e81] hover:bg-[#1e1b4b] disabled:opacity-50 text-white text-xs font-bold transition shadow-sm flex items-center justify-center gap-1.5 cursor-pointer">
               <span v-if="isAddingMethod"
                 class="h-3.5 w-3.5 border-2 border-white border-t-transparent rounded-full animate-spin"></span>
               <span>Save Method</span>

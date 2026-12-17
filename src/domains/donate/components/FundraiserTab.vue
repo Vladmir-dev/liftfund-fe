@@ -280,7 +280,7 @@ onMounted(() => {
             <h4 class="font-extrabold text-slate-900 text-sm leading-snug">{{ title }}</h4>
             <span
               class="text-[10px] font-extrabold px-2 py-0.5 rounded-full capitalize"
-              :class="selectedStatus === 'active' ? 'bg-emerald-50 text-emerald-800 border border-emerald-200' : selectedStatus === 'paused' ? 'bg-amber-50 text-amber-800 border border-amber-200' : 'bg-slate-100 text-slate-700'">
+              :class="selectedStatus === 'active' ? 'bg-indigo-50 text-indigo-800 border border-indigo-200' : selectedStatus === 'paused' ? 'bg-amber-50 text-amber-800 border border-amber-200' : 'bg-slate-100 text-slate-700'">
               {{ selectedStatus }}
             </span>
           </div>
@@ -354,7 +354,7 @@ onMounted(() => {
         class="bg-white border border-slate-100 rounded-2xl p-4 flex items-center justify-between hover:shadow-md transition-all cursor-pointer group">
         <div class="flex items-center gap-3">
           <div
-            class="w-7 h-7 rounded-lg bg-emerald-50 flex items-center justify-center text-[#024731] border border-emerald-100">
+            class="w-7 h-7 rounded-lg bg-indigo-50 flex items-center justify-center text-[#312e81] border border-indigo-100">
             <iconify-icon icon="ph:users-three-bold" class="text-sm"></iconify-icon>
           </div>
           <div>
@@ -366,7 +366,7 @@ onMounted(() => {
         </div>
         <div class="flex items-center gap-2">
           <span v-if="teamMembers.length > 0"
-            class="text-[10px] font-extrabold px-2.5 py-0.5 bg-[#edfce0] text-[#024731] rounded-full border border-[#bbf770]/70">
+            class="text-[10px] font-extrabold px-2.5 py-0.5 bg-[#e0e7ff] text-[#312e81] rounded-full border border-[#c7d2fe]/70">
             {{ teamMembers.length }}
           </span>
           <iconify-icon icon="ph:caret-right-bold"
@@ -435,7 +435,7 @@ onMounted(() => {
           <button
             @click="triggerMediaUpload"
             :disabled="isUploadingMedia"
-            class="px-4 py-2 bg-[#024731] hover:bg-[#013424] disabled:opacity-50 text-white font-bold text-xs rounded-xl shadow-xs transition flex items-center gap-1.5 cursor-pointer">
+            class="px-4 py-2 bg-[#312e81] hover:bg-[#1e1b4b] disabled:opacity-50 text-white font-bold text-xs rounded-xl shadow-xs transition flex items-center gap-1.5 cursor-pointer">
             <span v-if="isUploadingMedia" class="h-3.5 w-3.5 border-2 border-white border-t-transparent rounded-full animate-spin"></span>
             <iconify-icon v-else icon="ph:upload-simple-bold" class="text-sm"></iconify-icon>
             <span>Upload Photo</span>
@@ -444,7 +444,7 @@ onMounted(() => {
 
         <!-- Photos Grid -->
         <div v-if="isLoadingGallery" class="p-8 text-center">
-          <span class="h-5 w-5 border-2 border-[#024731] border-t-transparent rounded-full animate-spin inline-block mb-1"></span>
+          <span class="h-5 w-5 border-2 border-[#312e81] border-t-transparent rounded-full animate-spin inline-block mb-1"></span>
           <p class="text-xs text-slate-400 font-medium">Loading photos...</p>
         </div>
 
@@ -542,7 +542,7 @@ onMounted(() => {
               type="button"
               @click="selectedStatus = 'active'"
               class="p-3 rounded-2xl border text-center transition flex flex-col items-center gap-1.5 cursor-pointer"
-              :class="selectedStatus === 'active' ? 'bg-[#edfce0] border-[#024731] text-[#024731] font-black' : 'border-slate-200 text-slate-600 hover:bg-slate-50 font-bold'">
+              :class="selectedStatus === 'active' ? 'bg-[#e0e7ff] border-[#312e81] text-[#312e81] font-black' : 'border-slate-200 text-slate-600 hover:bg-slate-50 font-bold'">
               <iconify-icon icon="ph:check-circle-bold" class="text-lg"></iconify-icon>
               <span class="text-xs">Active</span>
               <span class="text-[9px] text-slate-400 font-normal">Accepts donations</span>
@@ -600,7 +600,7 @@ onMounted(() => {
               :aria-checked="hideDonations"
               :disabled="globalHideAll || routingActive"
               @click="hideDonations = !hideDonations"
-              class="relative w-11 h-6 rounded-full shrink-0 transition-colors cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#024731]/30 disabled:cursor-not-allowed disabled:opacity-60"
+              class="relative w-11 h-6 rounded-full shrink-0 transition-colors cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#312e81]/30 disabled:cursor-not-allowed disabled:opacity-60"
               :class="(routingActive || hideDonations || globalHideAll) ? 'bg-amber-500' : 'bg-slate-300'">
               <span
                 class="absolute top-0.5 left-0.5 w-5 h-5 rounded-full bg-white shadow transition-transform"
@@ -620,7 +620,7 @@ onMounted(() => {
                 min="1"
                 step="1"
                 placeholder="e.g. 5000"
-                class="w-full py-2.5 pl-7 pr-3.5 rounded-2xl border border-slate-200 bg-white text-sm font-bold text-slate-900 placeholder:text-slate-300 focus:outline-none focus:ring-2 focus:ring-[#024731]/30 focus:border-[#024731]"
+                class="w-full py-2.5 pl-7 pr-3.5 rounded-2xl border border-slate-200 bg-white text-sm font-bold text-slate-900 placeholder:text-slate-300 focus:outline-none focus:ring-2 focus:ring-[#312e81]/30 focus:border-[#312e81]"
               />
             </div>
             <p class="text-[10px] text-slate-400 font-medium">
@@ -631,7 +631,7 @@ onMounted(() => {
           <button
             @click="handleSaveSettings"
             :disabled="isSavingSettings"
-            class="mt-2 py-3 px-5 bg-[#024731] hover:bg-[#013424] disabled:opacity-50 text-white font-bold text-xs rounded-2xl shadow-sm transition flex items-center justify-center gap-2 cursor-pointer">
+            class="mt-2 py-3 px-5 bg-[#312e81] hover:bg-[#1e1b4b] disabled:opacity-50 text-white font-bold text-xs rounded-2xl shadow-sm transition flex items-center justify-center gap-2 cursor-pointer">
             <span v-if="isSavingSettings" class="h-4 w-4 border-2 border-white border-t-transparent rounded-full animate-spin"></span>
             <span>Save Changes</span>
           </button>
@@ -703,7 +703,7 @@ onMounted(() => {
         <!-- Modal Header -->
         <div class="flex items-center justify-between border-b border-slate-100 pb-4">
           <div class="flex items-center gap-2.5">
-            <div class="w-9 h-9 rounded-full bg-[#edfce0] text-[#024731] flex items-center justify-center text-lg">
+            <div class="w-9 h-9 rounded-full bg-[#e0e7ff] text-[#312e81] flex items-center justify-center text-lg">
               <iconify-icon icon="ph:users-three-bold"></iconify-icon>
             </div>
             <div>
@@ -735,19 +735,19 @@ onMounted(() => {
               v-model="inviteEmail"
               placeholder="collaborator@example.com"
               :disabled="isInviting"
-              class="flex-1 px-3.5 py-2.5 bg-white rounded-xl border border-slate-200 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#024731]"
+              class="flex-1 px-3.5 py-2.5 bg-white rounded-xl border border-slate-200 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-[#312e81]"
             />
             <select
               v-model="inviteRole"
               :disabled="isInviting"
-              class="px-3 py-2.5 bg-white rounded-xl border border-slate-200 text-xs font-bold text-slate-700 focus:outline-none focus:ring-2 focus:ring-[#024731]">
+              class="px-3 py-2.5 bg-white rounded-xl border border-slate-200 text-xs font-bold text-slate-700 focus:outline-none focus:ring-2 focus:ring-[#312e81]">
               <option value="co-organizer">Co-organizer</option>
               <option value="member">Team Member</option>
             </select>
             <button
               @click="handleAddMember"
               :disabled="isInviting || !inviteEmail.trim()"
-              class="px-4 py-2.5 bg-[#024731] hover:bg-[#013424] disabled:opacity-50 text-white font-bold text-xs rounded-xl shadow-xs transition flex items-center justify-center gap-1.5 cursor-pointer">
+              class="px-4 py-2.5 bg-[#312e81] hover:bg-[#1e1b4b] disabled:opacity-50 text-white font-bold text-xs rounded-xl shadow-xs transition flex items-center justify-center gap-1.5 cursor-pointer">
               <span v-if="isInviting" class="h-3.5 w-3.5 border-2 border-white border-t-transparent rounded-full animate-spin"></span>
               <span>Add</span>
             </button>
@@ -762,7 +762,7 @@ onMounted(() => {
           </div>
 
           <div v-if="isLoadingTeam" class="p-6 text-center">
-            <span class="h-5 w-5 border-2 border-[#024731] border-t-transparent rounded-full animate-spin inline-block mb-1"></span>
+            <span class="h-5 w-5 border-2 border-[#312e81] border-t-transparent rounded-full animate-spin inline-block mb-1"></span>
             <p class="text-xs text-slate-400 font-medium">Loading team members...</p>
           </div>
 
@@ -772,13 +772,13 @@ onMounted(() => {
               :key="m.id || m.userId"
               class="p-3.5 rounded-2xl border border-slate-150 bg-white flex items-center justify-between gap-3 shadow-xs">
               <div class="flex items-center gap-3">
-                <div class="w-9 h-9 rounded-full bg-emerald-100 text-[#024731] flex items-center justify-center font-black text-xs shrink-0">
+                <div class="w-9 h-9 rounded-full bg-indigo-100 text-[#312e81] flex items-center justify-center font-black text-xs shrink-0">
                   {{ ((m.userName || m.userEmail || 'C').charAt(0)).toUpperCase() }}
                 </div>
                 <div>
                   <div class="flex items-center gap-2">
                     <span class="font-extrabold text-xs text-slate-900">{{ m.userName || m.userEmail || 'Collaborator' }}</span>
-                    <span class="text-[10px] px-2 py-0.5 bg-emerald-50 text-emerald-800 font-bold rounded-full capitalize">
+                    <span class="text-[10px] px-2 py-0.5 bg-indigo-50 text-indigo-800 font-bold rounded-full capitalize">
                       {{ m.role || 'Co-organizer' }}
                     </span>
                   </div>

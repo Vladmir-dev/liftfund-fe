@@ -86,19 +86,19 @@ const goToCategories = () => {
         
         <!-- Verifying State -->
         <div v-if="isVerifying" class="py-12 flex flex-col items-center justify-center">
-          <span class="h-12 w-12 border-3 border-[#024731] border-t-transparent rounded-full animate-spin mb-4"></span>
+          <span class="h-12 w-12 border-3 border-[#312e81] border-t-transparent rounded-full animate-spin mb-4"></span>
           <h2 class="text-xl font-black text-slate-900 mb-1">Confirming Payment...</h2>
           <p class="text-xs text-slate-500 font-medium">Verifying your donation</p>
         </div>
 
         <!-- Success State -->
         <div v-else-if="isSuccess" class="flex flex-col items-center">
-          <div class="w-20 h-20 rounded-full bg-[#edfce0] border-2 border-[#bbf770] flex items-center justify-center text-4xl mb-5 text-[#02a95c] shadow-sm animate-bounce">
+          <div class="w-20 h-20 rounded-full bg-[#e0e7ff] border-2 border-[#c7d2fe] flex items-center justify-center text-4xl mb-5 text-[#4f46e5] shadow-sm animate-bounce">
             <iconify-icon icon="ph:check-circle-fill"></iconify-icon>
           </div>
 
-          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#edfce0] border border-[#bbf770] text-[#024731] text-xs font-bold mb-3">
-            <iconify-icon icon="ph:shield-check-fill" class="text-sm text-[#02a95c]"></iconify-icon>
+          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#e0e7ff] border border-[#c7d2fe] text-[#312e81] text-xs font-bold mb-3">
+            <iconify-icon icon="ph:shield-check-fill" class="text-sm text-[#4f46e5]"></iconify-icon>
             <span>Verified &amp; Confirmed</span>
           </div>
 
@@ -118,8 +118,8 @@ const goToCategories = () => {
             </div>
             <div class="flex justify-between items-center text-xs">
               <span class="text-slate-400 font-semibold">Status</span>
-              <span class="font-bold bg-emerald-50 px-2 py-0.5 rounded-md border"
-                :class="status === 'succeeded' ? 'text-emerald-600 border-emerald-200' : 'text-amber-600 border-amber-200'">
+              <span class="font-bold bg-indigo-50 px-2 py-0.5 rounded-md border"
+                :class="status === 'succeeded' ? 'text-indigo-600 border-indigo-200' : 'text-amber-600 border-amber-200'">
                 {{ status === 'succeeded' ? 'Completed' : 'Pending Confirmation' }}
               </span>
             </div>
@@ -131,7 +131,7 @@ const goToCategories = () => {
               Return Home
             </button>
             <button @click="goToCategories"
-              class="py-3 px-4 rounded-xl bg-[#024731] hover:bg-[#013424] text-white text-xs font-bold transition shadow-md shadow-emerald-950/20 cursor-pointer">
+              class="py-3 px-4 rounded-xl bg-[#312e81] hover:bg-[#1e1b4b] text-white text-xs font-bold transition shadow-md shadow-indigo-950/20 cursor-pointer">
               Explore Fundraisers
             </button>
           </div>
@@ -156,7 +156,7 @@ const goToCategories = () => {
               Return Home
             </button>
             <button @click="goToCategories"
-              class="py-3 px-4 rounded-xl bg-[#024731] hover:bg-[#013424] text-white text-xs font-bold transition shadow-md shadow-emerald-950/20 cursor-pointer">
+              class="py-3 px-4 rounded-xl bg-[#312e81] hover:bg-[#1e1b4b] text-white text-xs font-bold transition shadow-md shadow-indigo-950/20 cursor-pointer">
               Explore Fundraisers
             </button>
           </div>
@@ -170,7 +170,7 @@ const goToCategories = () => {
           <h2 class="text-xl font-bold text-slate-900 mb-2">Payment Verification Incomplete</h2>
           <p class="text-xs text-slate-500 mb-6 max-w-sm">{{ errorMessage || 'We were unable to immediately confirm your payment. If funds were deducted, your donation will reflect shortly.' }}</p>
           <button @click="goToHome"
-            class="py-3 px-6 rounded-xl bg-[#024731] text-white text-xs font-bold cursor-pointer">
+            class="py-3 px-6 rounded-xl bg-[#312e81] text-white text-xs font-bold cursor-pointer">
             Return Home
           </button>
         </div>

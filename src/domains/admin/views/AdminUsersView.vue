@@ -134,10 +134,10 @@ const handleCreateUser = async () => {
       <div class="max-w-7xl mx-auto flex items-center justify-between">
         <div class="flex items-center gap-3">
           <RouterLink to="/" class="flex items-center gap-1.5">
-            <iconify-icon icon="lucide:sunrise" class="text-[#02a95c] text-2xl"></iconify-icon>
-            <span class="text-xl font-black text-[#024731] tracking-tight">helpfund</span>
+            <iconify-icon icon="lucide:hand-heart" class="text-[#4f46e5] text-2xl"></iconify-icon>
+            <span class="text-xl font-black text-[#312e81] tracking-tight">helpfund</span>
           </RouterLink>
-          <span class="text-xs bg-emerald-100 text-[#024731] px-2 py-0.5 rounded font-extrabold tracking-wider uppercase">
+          <span class="text-xs bg-indigo-100 text-[#312e81] px-2 py-0.5 rounded font-extrabold tracking-wider uppercase">
             Admin Portal
           </span>
         </div>
@@ -180,7 +180,7 @@ const handleCreateUser = async () => {
           </button>
           <button 
             @click="openModal" 
-            class="px-5 py-2 bg-[#024731] hover:bg-[#013424] text-white rounded-xl text-sm font-bold flex items-center gap-2 shadow-md cursor-pointer transition-all"
+            class="px-5 py-2 bg-[#312e81] hover:bg-[#1e1b4b] text-white rounded-xl text-sm font-bold flex items-center gap-2 shadow-md cursor-pointer transition-all"
           >
             <iconify-icon icon="fa6-solid:user-plus"></iconify-icon>
             Create User
@@ -189,7 +189,7 @@ const handleCreateUser = async () => {
       </div>
 
       <!-- Notification Alerts -->
-      <div v-if="successMessage" class="mb-6 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-[#024731] text-sm font-semibold flex items-center justify-between">
+      <div v-if="successMessage" class="mb-6 p-4 rounded-xl bg-indigo-50 border border-indigo-200 text-[#312e81] text-sm font-semibold flex items-center justify-between">
         <span>{{ successMessage }}</span>
         <button @click="successMessage = ''" class="text-slate-400 hover:text-slate-700">✕</button>
       </div>
@@ -202,7 +202,7 @@ const handleCreateUser = async () => {
       <!-- Users Table Card -->
       <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
         <div v-if="isLoading" class="p-12 text-center">
-          <span class="h-8 w-8 border-3 border-[#024731] border-t-transparent rounded-full animate-spin inline-block mb-3"></span>
+          <span class="h-8 w-8 border-3 border-[#312e81] border-t-transparent rounded-full animate-spin inline-block mb-3"></span>
           <p class="text-sm font-bold text-slate-600">Loading user accounts...</p>
         </div>
 
@@ -212,7 +212,7 @@ const handleCreateUser = async () => {
           </div>
           <h3 class="font-bold text-slate-800 mb-1">No users found</h3>
           <p class="text-xs text-slate-400 mb-4">No accounts were returned by the backend.</p>
-          <button @click="openModal" class="text-sm font-bold text-[#024731] hover:underline">
+          <button @click="openModal" class="text-sm font-bold text-[#312e81] hover:underline">
             + Provision first user
           </button>
         </div>
@@ -231,7 +231,7 @@ const handleCreateUser = async () => {
             <tbody class="divide-y divide-slate-100 font-medium text-slate-700">
               <tr v-for="u in users" :key="u.id" class="hover:bg-slate-50/80 transition-colors">
                 <td class="py-4 px-6 flex items-center gap-3">
-                  <div class="w-9 h-9 rounded-full bg-emerald-100 text-[#024731] flex items-center justify-center font-bold text-xs uppercase shrink-0">
+                  <div class="w-9 h-9 rounded-full bg-indigo-100 text-[#312e81] flex items-center justify-center font-bold text-xs uppercase shrink-0">
                     {{ u.name ? u.name.charAt(0) : 'U' }}
                   </div>
                   <div>
@@ -249,7 +249,7 @@ const handleCreateUser = async () => {
                     :class="{
                       'bg-purple-100 text-purple-700': u.accountType === 'BACKOFFICE',
                       'bg-blue-100 text-blue-700': u.accountType === 'ORGANIZATION',
-                      'bg-emerald-100 text-emerald-700': u.accountType === 'CLIENT'
+                      'bg-indigo-100 text-indigo-700': u.accountType === 'CLIENT'
                     }"
                   >
                     {{ u.accountType }}
@@ -258,9 +258,9 @@ const handleCreateUser = async () => {
                 <td class="py-4 px-6">
                   <span 
                     class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold"
-                    :class="u.isActive?.Bool !== false ? 'bg-emerald-50 text-emerald-700' : 'bg-rose-50 text-rose-700'"
+                    :class="u.isActive?.Bool !== false ? 'bg-indigo-50 text-indigo-700' : 'bg-rose-50 text-rose-700'"
                   >
-                    <span class="w-1.5 h-1.5 rounded-full" :class="u.isActive?.Bool !== false ? 'bg-emerald-500' : 'bg-rose-500'"></span>
+                    <span class="w-1.5 h-1.5 rounded-full" :class="u.isActive?.Bool !== false ? 'bg-indigo-500' : 'bg-rose-500'"></span>
                     {{ u.isActive?.Bool !== false ? 'Active' : 'Disabled' }}
                   </span>
                 </td>
@@ -290,29 +290,29 @@ const handleCreateUser = async () => {
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
               <label class="block text-xs font-bold text-slate-700 mb-1">First Name *</label>
-              <input type="text" v-model="form.firstName" required class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-[#024731]" />
+              <input type="text" v-model="form.firstName" required class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-[#312e81]" />
             </div>
             <div>
               <label class="block text-xs font-bold text-slate-700 mb-1">Last Name *</label>
-              <input type="text" v-model="form.lastName" required class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-[#024731]" />
+              <input type="text" v-model="form.lastName" required class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-[#312e81]" />
             </div>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
               <label class="block text-xs font-bold text-slate-700 mb-1">Email Address *</label>
-              <input type="email" v-model="form.email" required class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-[#024731]" />
+              <input type="email" v-model="form.email" required class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-[#312e81]" />
             </div>
             <div>
               <label class="block text-xs font-bold text-slate-700 mb-1">Phone Number *</label>
-              <input type="tel" v-model="form.phone" required placeholder="+256..." class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-[#024731]" />
+              <input type="tel" v-model="form.phone" required placeholder="+256..." class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-[#312e81]" />
             </div>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <div>
               <label class="block text-xs font-bold text-slate-700 mb-1">Account Type *</label>
-              <select v-model="form.accountType" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-[#024731]">
+              <select v-model="form.accountType" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-[#312e81]">
                 <option value="CLIENT">Client / Fundraiser</option>
                 <option value="BACKOFFICE">Platform Admin (Backoffice)</option>
                 <option value="ORGANIZATION">Organization</option>
@@ -320,13 +320,13 @@ const handleCreateUser = async () => {
             </div>
             <div>
               <label class="block text-xs font-bold text-slate-700 mb-1">ID Number / NIN</label>
-              <input type="text" v-model="form.idNumber" placeholder="CM..." class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-[#024731]" />
+              <input type="text" v-model="form.idNumber" placeholder="CM..." class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-[#312e81]" />
             </div>
           </div>
 
           <div>
             <label class="block text-xs font-bold text-slate-700 mb-1">Address</label>
-            <input type="text" v-model="form.address" placeholder="e.g. Kampala, Uganda" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-[#024731]" />
+            <input type="text" v-model="form.address" placeholder="e.g. Kampala, Uganda" class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:ring-2 focus:ring-[#312e81]" />
           </div>
 
           <div class="pt-4 flex items-center justify-end gap-3 border-t border-slate-100">
@@ -340,7 +340,7 @@ const handleCreateUser = async () => {
             <button 
               type="submit" 
               :disabled="isSubmitting" 
-              class="px-6 py-2.5 rounded-xl bg-[#024731] hover:bg-[#013424] text-white text-sm font-bold shadow-md cursor-pointer flex items-center gap-2"
+              class="px-6 py-2.5 rounded-xl bg-[#312e81] hover:bg-[#1e1b4b] text-white text-sm font-bold shadow-md cursor-pointer flex items-center gap-2"
             >
               <span v-if="isSubmitting" class="h-4 w-4 border-2 border-white border-t-transparent rounded-full animate-spin"></span>
               <span>Provision User</span>

@@ -91,14 +91,14 @@ const getProgressPercent = (raised: number, target: number) => {
     <main class="max-w-7xl mx-auto px-4 py-16">
       <!-- Breadcrumbs -->
       <nav class="text-xs font-semibold text-slate-400 mb-6 flex items-center gap-1.5">
-        <RouterLink to="/" class="hover:text-[#024731] transition-colors">Home</RouterLink>
+        <RouterLink to="/" class="hover:text-[#312e81] transition-colors">Home</RouterLink>
         <span>/</span>
         <span class="text-slate-600">Signature Funds</span>
       </nav>
 
       <!-- Signature Funds Header -->
       <div class="text-center max-w-4xl mx-auto mb-12">
-        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#bbf770] text-[#024731] text-xs font-black uppercase tracking-wider mb-4">
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#c7d2fe] text-[#312e81] text-xs font-black uppercase tracking-wider mb-4">
           DIRECT CRISIS RELIEF
         </span>
         <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-slate-900 leading-tight mb-6">
@@ -118,12 +118,12 @@ const getProgressPercent = (raised: number, target: number) => {
           <div>
             <div class="aspect-[16/10] overflow-hidden bg-slate-100 relative">
               <img :src="fund.imageUrl" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" :alt="fund.name" />
-              <span class="absolute top-4 left-4 bg-white/95 backdrop-blur-sm text-[#024731] text-[10px] font-black uppercase px-3 py-1 rounded-full border border-[#d8fc9e] shadow-sm">
+              <span class="absolute top-4 left-4 bg-white/95 backdrop-blur-sm text-[#312e81] text-[10px] font-black uppercase px-3 py-1 rounded-full border border-[#a5b4fc] shadow-sm">
                 {{ fund.category }}
               </span>
             </div>
             <div class="p-6">
-              <h3 class="font-extrabold text-slate-900 text-xl mb-1 group-hover:text-[#024731] transition-colors">{{ fund.name }}</h3>
+              <h3 class="font-extrabold text-slate-900 text-xl mb-1 group-hover:text-[#312e81] transition-colors">{{ fund.name }}</h3>
               <p class="text-slate-500 text-xs sm:text-sm leading-relaxed mt-2">{{ fund.description }}</p>
             </div>
           </div>
@@ -133,13 +133,13 @@ const getProgressPercent = (raised: number, target: number) => {
             <div class="p-4 bg-slate-50 rounded-2xl border border-slate-100 mb-4 text-xs font-bold text-slate-700">
               <div class="flex items-center justify-between mb-1.5">
                 <span>${{ fund.raisedAmount.toLocaleString() }} raised</span>
-                <span class="text-[#024731] font-black">{{ getProgressPercent(fund.raisedAmount, fund.targetAmount) }}%</span>
+                <span class="text-[#312e81] font-black">{{ getProgressPercent(fund.raisedAmount, fund.targetAmount) }}%</span>
               </div>
               <div class="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
-                <div class="h-full bg-[#02a95c] rounded-full transition-all duration-500" :style="{ width: getProgressPercent(fund.raisedAmount, fund.targetAmount) + '%' }"></div>
+                <div class="h-full bg-[#4f46e5] rounded-full transition-all duration-500" :style="{ width: getProgressPercent(fund.raisedAmount, fund.targetAmount) + '%' }"></div>
               </div>
             </div>
-            <button class="w-full bg-[#024731] hover:bg-[#013424] text-white text-xs font-bold py-3.5 rounded-xl transition-all shadow-md shadow-emerald-950/15 text-center cursor-pointer">
+            <button class="w-full bg-[#312e81] hover:bg-[#1e1b4b] text-white text-xs font-bold py-3.5 rounded-xl transition-all shadow-md shadow-indigo-950/15 text-center cursor-pointer">
               Donate to {{ fund.name }}
             </button>
           </div>
@@ -147,17 +147,17 @@ const getProgressPercent = (raised: number, target: number) => {
       </div>
     </main>
 
-    <!-- Ways to Give GoFundMe Forest Green Section -->
-    <section class="bg-[#024731] text-white py-16 text-center border-t border-emerald-950">
+    <!-- Ways to Give Brand Dark Section -->
+    <section class="bg-[#312e81] text-white py-16 text-center border-t border-indigo-950">
       <div class="max-w-4xl mx-auto px-4">
-        <span class="inline-flex items-center px-3 py-1 rounded-full bg-[#bbf770] text-[#024731] text-xs font-black uppercase tracking-wider mb-4">
+        <span class="inline-flex items-center px-3 py-1 rounded-full bg-[#c7d2fe] text-[#312e81] text-xs font-black uppercase tracking-wider mb-4">
           FLEXIBLE GIVING
         </span>
         <h2 class="text-3xl sm:text-4xl font-black mb-4 text-white">Ways to Give</h2>
-        <p class="text-emerald-100/90 text-sm sm:text-base max-w-xl mx-auto mb-8 leading-relaxed">
+        <p class="text-indigo-100/90 text-sm sm:text-base max-w-xl mx-auto mb-8 leading-relaxed">
           We accept tax-deductible donations via checks, crypto, donor-advised funds (DAFs), and wire or ACH transfers.
         </p>
-        <button @click="openDonateModal('fund-flood')" class="bg-white hover:bg-emerald-50 text-[#024731] font-black px-8 py-3.5 rounded-full shadow-lg hover:scale-[1.02] transition-all text-sm cursor-pointer">
+        <button @click="openDonateModal('fund-flood')" class="bg-white hover:bg-indigo-50 text-[#312e81] font-black px-8 py-3.5 rounded-full shadow-lg hover:scale-[1.02] transition-all text-sm cursor-pointer">
           Make a donation
         </button>
       </div>
@@ -175,7 +175,7 @@ const getProgressPercent = (raised: number, target: number) => {
         </button>
 
         <div v-if="donationSuccess" class="py-12 flex flex-col items-center justify-center text-center">
-          <div class="w-16 h-16 rounded-full bg-[#edfce0] text-[#02a95c] border-2 border-[#bbf770] flex items-center justify-center text-3xl mb-4 animate-bounce font-black">
+          <div class="w-16 h-16 rounded-full bg-[#e0e7ff] text-[#4f46e5] border-2 border-[#c7d2fe] flex items-center justify-center text-3xl mb-4 animate-bounce font-black">
             ✓
           </div>
           <h3 class="text-xl font-black text-slate-900 mb-1">Thank You!</h3>
@@ -183,7 +183,7 @@ const getProgressPercent = (raised: number, target: number) => {
         </div>
 
         <div v-else>
-          <span class="text-xs text-[#024731] font-black uppercase tracking-wider">Simulate Donation</span>
+          <span class="text-xs text-[#312e81] font-black uppercase tracking-wider">Simulate Donation</span>
           <h3 class="text-lg font-black text-slate-900 mt-1 mb-4 leading-tight">
             {{ funds.find(f => f.id === activeFundId)?.name || 'Signature Fund' }}
           </h3>
@@ -191,9 +191,9 @@ const getProgressPercent = (raised: number, target: number) => {
           <form @submit.prevent="handleDonate" class="flex flex-col gap-4">
             <div class="flex flex-col">
               <label class="text-xs text-slate-600 font-bold mb-1.5">Donation Amount ($)</label>
-              <input type="number" v-model="donationAmount" min="5" required class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#024731] text-sm" />
+              <input type="number" v-model="donationAmount" min="5" required class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#312e81] text-sm" />
             </div>
-            <button type="submit" :disabled="isDonating" class="w-full bg-[#024731] hover:bg-[#013424] text-white text-sm font-bold py-3.5 rounded-xl transition-all shadow-md shadow-emerald-950/20 flex items-center justify-center gap-2 cursor-pointer">
+            <button type="submit" :disabled="isDonating" class="w-full bg-[#312e81] hover:bg-[#1e1b4b] text-white text-sm font-bold py-3.5 rounded-xl transition-all shadow-md shadow-indigo-950/20 flex items-center justify-center gap-2 cursor-pointer">
               <span v-if="isDonating" class="h-4 w-4 border-2 border-white border-t-transparent rounded-full animate-spin"></span>
               <span>Confirm Donation</span>
             </button>

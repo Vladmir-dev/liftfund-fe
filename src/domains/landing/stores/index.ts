@@ -21,7 +21,7 @@ export const useLandingStore = defineStore('landing', () => {
     { id: 'medical', name: 'Medical', icon: 'heart', description: 'Help cover medical bills, treatments, and life-saving surgeries.', colorClass: 'bg-blue-50 text-blue-600 border-blue-100' },
     { id: 'emergency', name: 'Emergency', icon: 'shield-alert', description: 'Direct support for natural disasters, crises, and urgent safety needs.', colorClass: 'bg-red-50 text-red-600 border-red-100' },
     { id: 'community', name: 'Community', icon: 'users', description: 'Fund local neighborhood projects, community parks, and civic improvements.', colorClass: 'bg-amber-50 text-amber-600 border-amber-100' },
-    { id: 'education', name: 'Education', icon: 'graduation-cap', description: 'Support student fees, class materials, technology, and learning environments.', colorClass: 'bg-emerald-50 text-emerald-600 border-emerald-100' },
+    { id: 'education', name: 'Education', icon: 'graduation-cap', description: 'Support student fees, class materials, technology, and learning environments.', colorClass: 'bg-indigo-50 text-indigo-600 border-indigo-100' },
     { id: 'animals', name: 'Animals', icon: 'paw-print', description: 'Help animal shelters, rescue clinics, and vet care operations.', colorClass: 'bg-indigo-50 text-indigo-600 border-indigo-100' },
     { id: 'creative', name: 'Creative', icon: 'palette', description: 'Support local art, photography, indie films, and publishing dreams.', colorClass: 'bg-purple-50 text-purple-600 border-purple-100' }
   ])
@@ -29,8 +29,8 @@ export const useLandingStore = defineStore('landing', () => {
   // FAQ list
   const faqs = ref<FAQItem[]>([
     {
-      question: 'How do I start a HelpFund fundraiser?',
-      answer: 'Click the "Start a HelpFund" button, select your country, target category, and follow the simple steps to set up your story, cover photo, and goal.'
+      question: 'How do I start a fundraiser?',
+      answer: 'Click the "Start a Fundraiser" button, select your country, target category, and follow the simple steps to set up your story, cover photo, and goal.'
     },
     {
       question: 'Are donations on HelpFund secure?',

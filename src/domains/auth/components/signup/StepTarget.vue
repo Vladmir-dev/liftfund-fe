@@ -14,8 +14,8 @@ const emit = defineEmits<{
 
     <div class="flex flex-col gap-4">
       <!-- Yourself card -->
-      <div @click="emit('update:beneficiary', 'Yourself')" class="border rounded-2xl p-5 flex items-start gap-4 cursor-pointer transition-all hover:bg-slate-50/50" :class="beneficiary === 'Yourself' ? 'border-[#024731] ring-2 ring-[#024731]/15 bg-[#edfce0]/20' : 'border-slate-200'">
-        <div class="w-14 h-14 rounded-xl flex items-center justify-center shrink-0 text-3xl transition-colors" :class="beneficiary === 'Yourself' ? 'bg-[#edfce0] text-[#024731] border border-[#bbf770]' : 'bg-slate-50 text-slate-500 border border-slate-100'">
+      <div @click="emit('update:beneficiary', 'Yourself')" class="border rounded-2xl p-5 flex items-start gap-4 cursor-pointer transition-all hover:bg-slate-50/50" :class="beneficiary === 'Yourself' ? 'border-[#312e81] ring-2 ring-[#312e81]/15 bg-[#e0e7ff]/20' : 'border-slate-200'">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center shrink-0 text-3xl transition-colors" :class="beneficiary === 'Yourself' ? 'bg-[#e0e7ff] text-[#312e81] border border-[#c7d2fe]' : 'bg-slate-50 text-slate-500 border border-slate-100'">
           <iconify-icon icon="ph:hand-heart-bold"></iconify-icon>
         </div>
         <div>
@@ -25,8 +25,8 @@ const emit = defineEmits<{
       </div>
 
       <!-- Someone else card -->
-      <div @click="emit('update:beneficiary', 'Someone else')" class="border rounded-2xl p-5 flex items-start gap-4 cursor-pointer transition-all hover:bg-slate-50/50" :class="beneficiary === 'Someone else' ? 'border-[#024731] ring-2 ring-[#024731]/15 bg-[#edfce0]/20' : 'border-slate-200'">
-        <div class="w-14 h-14 rounded-xl flex items-center justify-center shrink-0 text-3xl transition-colors" :class="beneficiary === 'Someone else' ? 'bg-[#edfce0] text-[#024731] border border-[#bbf770]' : 'bg-slate-50 text-slate-500 border border-slate-100'">
+      <div @click="emit('update:beneficiary', 'Someone else')" class="border rounded-2xl p-5 flex items-start gap-4 cursor-pointer transition-all hover:bg-slate-50/50" :class="beneficiary === 'Someone else' ? 'border-[#312e81] ring-2 ring-[#312e81]/15 bg-[#e0e7ff]/20' : 'border-slate-200'">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center shrink-0 text-3xl transition-colors" :class="beneficiary === 'Someone else' ? 'bg-[#e0e7ff] text-[#312e81] border border-[#c7d2fe]' : 'bg-slate-50 text-slate-500 border border-slate-100'">
           <iconify-icon icon="ph:users-three-bold"></iconify-icon>
         </div>
         <div>
@@ -36,8 +36,8 @@ const emit = defineEmits<{
       </div>
 
       <!-- Charity card -->
-      <div @click="emit('update:beneficiary', 'Charity')" class="border rounded-2xl p-5 flex items-start gap-4 cursor-pointer transition-all hover:bg-slate-50/50" :class="beneficiary === 'Charity' ? 'border-[#024731] ring-2 ring-[#024731]/15 bg-[#edfce0]/20' : 'border-slate-200'">
-        <div class="w-14 h-14 rounded-xl flex items-center justify-center shrink-0 text-3xl transition-colors" :class="beneficiary === 'Charity' ? 'bg-[#edfce0] text-[#024731] border border-[#bbf770]' : 'bg-slate-50 text-slate-500 border border-slate-100'">
+      <div @click="emit('update:beneficiary', 'Charity')" class="border rounded-2xl p-5 flex items-start gap-4 cursor-pointer transition-all hover:bg-slate-50/50" :class="beneficiary === 'Charity' ? 'border-[#312e81] ring-2 ring-[#312e81]/15 bg-[#e0e7ff]/20' : 'border-slate-200'">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center shrink-0 text-3xl transition-colors" :class="beneficiary === 'Charity' ? 'bg-[#e0e7ff] text-[#312e81] border border-[#c7d2fe]' : 'bg-slate-50 text-slate-500 border border-slate-100'">
           <iconify-icon icon="lucide:ribbon"></iconify-icon>
         </div>
         <div>

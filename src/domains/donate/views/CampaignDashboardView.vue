@@ -238,7 +238,7 @@ const handlePostUpdate = (text: string) => {
 <template>
   <div v-if="isLoading" class="min-h-screen bg-slate-50 flex items-center justify-center">
     <div class="flex flex-col items-center gap-3">
-      <div class="h-8 w-8 border-3 border-[#024731] border-t-transparent rounded-full animate-spin"></div>
+      <div class="h-8 w-8 border-3 border-[#312e81] border-t-transparent rounded-full animate-spin"></div>
       <p class="text-xs font-bold text-slate-500">Loading campaign dashboard...</p>
     </div>
   </div>
@@ -256,48 +256,48 @@ const handlePostUpdate = (text: string) => {
           <li>
             <button @click="activeTab = 'today'"
               class="w-full flex items-center gap-3 px-4 py-3 rounded-2xl transition-all cursor-pointer text-left"
-              :class="activeTab === 'today' ? 'bg-[#edfce0] text-[#024731] border-l-4 border-[#024731] font-extrabold' : 'hover:bg-slate-50 hover:text-slate-800'">
-              <iconify-icon icon="ph:check-circle-bold" class="text-base" :class="activeTab === 'today' ? 'text-[#024731]' : 'text-slate-400'"></iconify-icon>
+              :class="activeTab === 'today' ? 'bg-[#e0e7ff] text-[#312e81] border-l-4 border-[#312e81] font-extrabold' : 'hover:bg-slate-50 hover:text-slate-800'">
+              <iconify-icon icon="ph:check-circle-bold" class="text-base" :class="activeTab === 'today' ? 'text-[#312e81]' : 'text-slate-400'"></iconify-icon>
               <span>Today Overview</span>
             </button>
           </li>
           <li>
             <button @click="activeTab = 'supporters'"
               class="w-full flex items-center gap-3 px-4 py-3 rounded-2xl transition-all cursor-pointer text-left"
-              :class="activeTab === 'supporters' ? 'bg-[#edfce0] text-[#024731] border-l-4 border-[#024731] font-extrabold' : 'hover:bg-slate-50 hover:text-slate-800'">
-              <iconify-icon icon="ph:users-bold" class="text-base" :class="activeTab === 'supporters' ? 'text-[#024731]' : 'text-slate-400'"></iconify-icon>
+              :class="activeTab === 'supporters' ? 'bg-[#e0e7ff] text-[#312e81] border-l-4 border-[#312e81] font-extrabold' : 'hover:bg-slate-50 hover:text-slate-800'">
+              <iconify-icon icon="ph:users-bold" class="text-base" :class="activeTab === 'supporters' ? 'text-[#312e81]' : 'text-slate-400'"></iconify-icon>
               <span>Supporters</span>
             </button>
           </li>
           <li>
             <button @click="activeTab = 'transfers'"
               class="w-full flex items-center gap-3 px-4 py-3 rounded-2xl transition-all cursor-pointer text-left"
-              :class="activeTab === 'transfers' ? 'bg-[#edfce0] text-[#024731] border-l-4 border-[#024731] font-extrabold' : 'hover:bg-slate-50 hover:text-slate-800'">
-              <iconify-icon icon="ph:bank-bold" class="text-base" :class="activeTab === 'transfers' ? 'text-[#024731]' : 'text-slate-400'"></iconify-icon>
+              :class="activeTab === 'transfers' ? 'bg-[#e0e7ff] text-[#312e81] border-l-4 border-[#312e81] font-extrabold' : 'hover:bg-slate-50 hover:text-slate-800'">
+              <iconify-icon icon="ph:bank-bold" class="text-base" :class="activeTab === 'transfers' ? 'text-[#312e81]' : 'text-slate-400'"></iconify-icon>
               <span>Transfers & Payouts</span>
             </button>
           </li>
           <li>
             <button @click="activeTab = 'updates'"
               class="w-full flex items-center gap-3 px-4 py-3 rounded-2xl transition-all cursor-pointer text-left"
-              :class="activeTab === 'updates' ? 'bg-[#edfce0] text-[#024731] border-l-4 border-[#024731] font-extrabold' : 'hover:bg-slate-50 hover:text-slate-800'">
-              <iconify-icon icon="ph:newspaper-bold" class="text-base" :class="activeTab === 'updates' ? 'text-[#024731]' : 'text-slate-400'"></iconify-icon>
+              :class="activeTab === 'updates' ? 'bg-[#e0e7ff] text-[#312e81] border-l-4 border-[#312e81] font-extrabold' : 'hover:bg-slate-50 hover:text-slate-800'">
+              <iconify-icon icon="ph:newspaper-bold" class="text-base" :class="activeTab === 'updates' ? 'text-[#312e81]' : 'text-slate-400'"></iconify-icon>
               <span>Updates</span>
             </button>
           </li>
           <li>
             <button @click="activeTab = 'sharehub'"
               class="w-full flex items-center gap-3 px-4 py-3 rounded-2xl transition-all cursor-pointer text-left"
-              :class="activeTab === 'sharehub' ? 'bg-[#edfce0] text-[#024731] border-l-4 border-[#024731] font-extrabold' : 'hover:bg-slate-50 hover:text-slate-800'">
-              <iconify-icon icon="ph:megaphone-bold" class="text-base" :class="activeTab === 'sharehub' ? 'text-[#024731]' : 'text-slate-400'"></iconify-icon>
+              :class="activeTab === 'sharehub' ? 'bg-[#e0e7ff] text-[#312e81] border-l-4 border-[#312e81] font-extrabold' : 'hover:bg-slate-50 hover:text-slate-800'">
+              <iconify-icon icon="ph:megaphone-bold" class="text-base" :class="activeTab === 'sharehub' ? 'text-[#312e81]' : 'text-slate-400'"></iconify-icon>
               <span>Sharehub</span>
             </button>
           </li>
           <li>
             <button @click="activeTab = 'fundraiser'"
               class="w-full flex items-center gap-3 px-4 py-3 rounded-2xl transition-all cursor-pointer text-left"
-              :class="activeTab === 'fundraiser' ? 'bg-[#edfce0] text-[#024731] border-l-4 border-[#024731] font-extrabold' : 'hover:bg-slate-50 hover:text-slate-800'">
-              <iconify-icon icon="ph:heart-bold" class="text-base" :class="activeTab === 'fundraiser' ? 'text-[#024731]' : 'text-slate-400'"></iconify-icon>
+              :class="activeTab === 'fundraiser' ? 'bg-[#e0e7ff] text-[#312e81] border-l-4 border-[#312e81] font-extrabold' : 'hover:bg-slate-50 hover:text-slate-800'">
+              <iconify-icon icon="ph:heart-bold" class="text-base" :class="activeTab === 'fundraiser' ? 'text-[#312e81]' : 'text-slate-400'"></iconify-icon>
               <span>Fundraiser Settings</span>
             </button>
           </li>
@@ -324,7 +324,7 @@ const handlePostUpdate = (text: string) => {
               <span>Edit fundraiser</span>
             </button>
             <RouterLink :to="`/campaign/${fundraiser.id}`"
-              class="bg-[#024731] hover:bg-[#013424] text-white font-bold text-xs px-5 py-2 rounded-full transition-all shadow-sm flex items-center gap-1.5">
+              class="bg-[#312e81] hover:bg-[#1e1b4b] text-white font-bold text-xs px-5 py-2 rounded-full transition-all shadow-sm flex items-center gap-1.5">
               <span>View live page</span>
               <iconify-icon icon="ph:arrow-square-out-bold" class="text-xs"></iconify-icon>
             </RouterLink>
@@ -446,7 +446,7 @@ const handlePostUpdate = (text: string) => {
             <div class="flex items-center justify-between mt-2">
               <span class="text-[11px] text-slate-400">JPG, PNG, or WebP (max 10MB)</span>
               <button type="button" @click="triggerImageUpload" :disabled="isUploadingImage"
-                class="text-xs font-bold text-[#024731] hover:underline flex items-center gap-1 cursor-pointer">
+                class="text-xs font-bold text-[#312e81] hover:underline flex items-center gap-1 cursor-pointer">
                 <iconify-icon icon="ph:upload-simple-bold"></iconify-icon>
                 <span>Upload new photo</span>
               </button>
@@ -457,21 +457,21 @@ const handlePostUpdate = (text: string) => {
           <div>
             <label class="block text-xs font-bold text-slate-700 mb-1.5">Fundraiser Title</label>
             <input v-model="editTitle" required type="text"
-              class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-900 focus:outline-none focus:border-[#024731] focus:bg-white" />
+              class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-900 focus:outline-none focus:border-[#312e81] focus:bg-white" />
           </div>
 
           <!-- Location input -->
           <div>
             <label class="block text-xs font-bold text-slate-700 mb-1.5">Location</label>
             <input v-model="editLocation" type="text" placeholder="e.g. Kampala, Uganda"
-              class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-900 focus:outline-none focus:border-[#024731] focus:bg-white" />
+              class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-semibold text-slate-900 focus:outline-none focus:border-[#312e81] focus:bg-white" />
           </div>
 
           <!-- Story textarea -->
           <div>
             <label class="block text-xs font-bold text-slate-700 mb-1.5">Fundraiser Story / Description</label>
             <textarea v-model="editStory" rows="5" placeholder="Share why you are raising funds..."
-              class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium text-slate-900 focus:outline-none focus:border-[#024731] focus:bg-white resize-none"></textarea>
+              class="w-full px-4 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs font-medium text-slate-900 focus:outline-none focus:border-[#312e81] focus:bg-white resize-none"></textarea>
           </div>
 
           <!-- Modal Action Buttons -->
@@ -481,7 +481,7 @@ const handlePostUpdate = (text: string) => {
               Cancel
             </button>
             <button type="submit" :disabled="isSavingCampaign || !editTitle.trim()"
-              class="px-6 py-2.5 bg-[#024731] hover:bg-[#013424] text-white font-bold text-xs rounded-full shadow-md transition-all flex items-center gap-2 cursor-pointer disabled:opacity-50">
+              class="px-6 py-2.5 bg-[#312e81] hover:bg-[#1e1b4b] text-white font-bold text-xs rounded-full shadow-md transition-all flex items-center gap-2 cursor-pointer disabled:opacity-50">
               <span v-if="isSavingCampaign" class="h-3.5 w-3.5 border-2 border-white border-t-transparent rounded-full animate-spin"></span>
               <span>Save Changes</span>
             </button>
@@ -498,7 +498,7 @@ const handlePostUpdate = (text: string) => {
     <h3 class="text-xl font-bold text-slate-900 mb-2">Fundraiser Not Found</h3>
     <p class="text-xs text-slate-500 mb-6 font-semibold">We could not locate this campaign in your dashboard.</p>
     <RouterLink to="/"
-      class="px-5 py-2.5 bg-[#024731] text-white font-bold text-xs rounded-full shadow hover:bg-[#013424] transition-all">
+      class="px-5 py-2.5 bg-[#312e81] text-white font-bold text-xs rounded-full shadow hover:bg-[#1e1b4b] transition-all">
       Return Home
     </RouterLink>
   </div>

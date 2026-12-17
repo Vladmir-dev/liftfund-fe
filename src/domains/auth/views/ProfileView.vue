@@ -283,7 +283,7 @@ const hasAddedSocial = computed(() => {
         class="bg-white rounded-3xl border border-slate-100 shadow-sm overflow-hidden mb-12 flex flex-col md:flex-row">
         <!-- Left Side: Profile Photo curved frame -->
         <div
-          class="bg-gradient-to-b from-emerald-200/50 to-emerald-800/80 p-8 flex flex-col items-center justify-center relative md:w-2/5 shrink-0 min-h-[300px]">
+          class="bg-gradient-to-b from-indigo-200/50 to-indigo-800/80 p-8 flex flex-col items-center justify-center relative md:w-2/5 shrink-0 min-h-[300px]">
 
           <!-- Avatar with interactive hover overlay -->
           <div class="relative group cursor-pointer" @click="triggerAvatarUpload" title="Click to upload profile photo">
@@ -309,9 +309,9 @@ const hasAddedSocial = computed(() => {
 
             <!-- Camera button badge -->
             <button type="button" :disabled="isUploadingAvatar"
-              class="absolute bottom-1 right-1 w-9 h-9 rounded-full bg-white text-[#024731] flex items-center justify-center shadow-md border border-slate-100 hover:bg-slate-50 transition-all cursor-pointer">
+              class="absolute bottom-1 right-1 w-9 h-9 rounded-full bg-white text-[#312e81] flex items-center justify-center shadow-md border border-slate-100 hover:bg-slate-50 transition-all cursor-pointer">
               <span v-if="isUploadingAvatar"
-                class="h-3.5 w-3.5 border-2 border-[#024731] border-t-transparent rounded-full animate-spin"></span>
+                class="h-3.5 w-3.5 border-2 border-[#312e81] border-t-transparent rounded-full animate-spin"></span>
               <iconify-icon v-else icon="ph:camera-bold" class="text-base"></iconify-icon>
             </button>
           </div>
@@ -351,14 +351,14 @@ const hasAddedSocial = computed(() => {
               <iconify-icon :icon="isPrivate ? 'lucide:eye-off' : 'lucide:eye'"
                 class="text-slate-400 text-sm"></iconify-icon>
               <span>Your profile is {{ isPrivate ? 'private' : 'public' }}.</span>
-              <button @click="toggleVisibility" class="text-[#024731] hover:underline font-bold ml-1 cursor-pointer">
+              <button @click="toggleVisibility" class="text-[#312e81] hover:underline font-bold ml-1 cursor-pointer">
                 Change visibility
               </button>
             </div>
           </div>
 
           <button
-            class="w-full sm:w-fit bg-[#024731] hover:bg-[#013424] text-white font-bold px-8 py-3.5 rounded-full shadow-md text-sm transition-all text-center cursor-pointer">
+            class="w-full sm:w-fit bg-[#312e81] hover:bg-[#1e1b4b] text-white font-bold px-8 py-3.5 rounded-full shadow-md text-sm transition-all text-center cursor-pointer">
             Share profile
           </button>
         </div>
@@ -374,7 +374,7 @@ const hasAddedSocial = computed(() => {
           <div
             class="bg-white rounded-2xl border border-slate-100 p-6 shadow-sm flex items-center gap-5 hover:shadow-md transition-all">
             <div
-              class="w-14 h-14 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-100 flex flex-col items-center justify-center font-black shrink-0">
+              class="w-14 h-14 rounded-full bg-indigo-50 text-indigo-800 border border-indigo-100 flex flex-col items-center justify-center font-black shrink-0">
               <span class="text-sm">1/5</span>
               <!-- <span class="text-sm -mt-1 uppercase">/5</span> -->
             </div>
@@ -391,18 +391,18 @@ const hasAddedSocial = computed(() => {
             <div class="flex items-center justify-between mb-2">
               <h3 class="font-extrabold text-slate-900 text-base">What I care about</h3>
               <button v-if="userIntro && !isEditingIntro" @click="isEditingIntro = true; tempIntro = userIntro"
-                class="text-xs font-bold text-[#024731] hover:underline cursor-pointer">Edit</button>
+                class="text-xs font-bold text-[#312e81] hover:underline cursor-pointer">Edit</button>
             </div>
 
             <!-- Inline editor -->
             <div v-if="isEditingIntro" class="mb-3">
               <textarea v-model="tempIntro" rows="3" placeholder="Share causes and passions you care about..."
-                class="w-full text-xs font-semibold p-3 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#024731] resize-none"></textarea>
+                class="w-full text-xs font-semibold p-3 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#312e81] resize-none"></textarea>
               <div class="flex justify-end gap-2 mt-2">
                 <button @click="isEditingIntro = false"
                   class="px-3 py-1.5 text-xs font-bold text-slate-500 hover:text-slate-800 cursor-pointer">Cancel</button>
                 <button @click="saveIntro"
-                  class="px-4 py-1.5 bg-[#024731] hover:bg-[#013424] text-white text-xs font-bold rounded-full cursor-pointer shadow-xs">Save</button>
+                  class="px-4 py-1.5 bg-[#312e81] hover:bg-[#1e1b4b] text-white text-xs font-bold rounded-full cursor-pointer shadow-xs">Save</button>
               </div>
             </div>
 
@@ -429,7 +429,7 @@ const hasAddedSocial = computed(() => {
             <div class="flex items-center justify-between mb-2">
               <h3 class="font-extrabold text-slate-900 text-base">My featured causes</h3>
               <button v-if="featuredCauses.length > 0"
-                class="text-xs font-bold text-[#024731] hover:underline cursor-pointer">+ Add more</button>
+                class="text-xs font-bold text-[#312e81] hover:underline cursor-pointer">+ Add more</button>
             </div>
             <p class="text-slate-500 text-xs sm:text-sm leading-relaxed mb-4">
               Start adding fundraisers and nonprofits to highlight on your public profile.
@@ -449,7 +449,7 @@ const hasAddedSocial = computed(() => {
               class="flex flex-col items-center justify-center p-8 bg-slate-50/50 rounded-2xl border border-dashed border-slate-200 text-center mb-4">
               <div
                 class="w-12 h-12 rounded-xl bg-white border border-slate-100 shadow-sm flex items-center justify-center mb-3">
-                <iconify-icon icon="lucide:heart-handshake" class="text-emerald-700 text-xl"></iconify-icon>
+                <iconify-icon icon="lucide:heart-handshake" class="text-indigo-700 text-xl"></iconify-icon>
               </div>
               <p class="text-xs font-bold text-slate-700 mb-1">No featured causes yet</p>
               <p class="text-slate-400 text-xs font-medium">Highlight your favorite fundraising campaigns</p>
@@ -515,19 +515,19 @@ const hasAddedSocial = computed(() => {
                   <!-- Display active user details -->
                   <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-left max-w-lg mx-auto mb-4 text-xs sm:text-sm">
                     <div v-if="userInfo.location" class="flex items-center gap-2 text-slate-700">
-                      <iconify-icon icon="lucide:map-pin" class="text-emerald-700 text-base"></iconify-icon>
+                      <iconify-icon icon="lucide:map-pin" class="text-indigo-700 text-base"></iconify-icon>
                       <span class="font-bold">Location:</span> <span>{{ userInfo.location }}</span>
                     </div>
                     <div v-if="userInfo.education" class="flex items-center gap-2 text-slate-700">
-                      <iconify-icon icon="lucide:graduation-cap" class="text-emerald-700 text-base"></iconify-icon>
+                      <iconify-icon icon="lucide:graduation-cap" class="text-indigo-700 text-base"></iconify-icon>
                       <span class="font-bold">Education:</span> <span>{{ userInfo.education }}</span>
                     </div>
                     <div v-if="userInfo.work" class="flex items-center gap-2 text-slate-700">
-                      <iconify-icon icon="lucide:briefcase" class="text-emerald-700 text-base"></iconify-icon>
+                      <iconify-icon icon="lucide:briefcase" class="text-indigo-700 text-base"></iconify-icon>
                       <span class="font-bold">Work:</span> <span>{{ userInfo.work }}</span>
                     </div>
                     <div v-if="userInfo.birthday" class="flex items-center gap-2 text-slate-700">
-                      <iconify-icon icon="lucide:gift" class="text-emerald-700 text-base"></iconify-icon>
+                      <iconify-icon icon="lucide:gift" class="text-indigo-700 text-base"></iconify-icon>
                       <span class="font-bold">Birthday:</span> <span>{{ userInfo.birthday }}</span>
                     </div>
                   </div>
@@ -645,7 +645,7 @@ const hasAddedSocial = computed(() => {
                 </div>
                 <button @click="toggleFollow(idx)"
                   class="px-4 py-1.5 rounded-full text-xs font-bold transition-all shrink-0 cursor-pointer"
-                  :class="person.followed ? 'bg-slate-100 border border-slate-200 text-slate-600' : 'bg-[#0f2e24] hover:bg-[#1a3f33] text-white'">
+                  :class="person.followed ? 'bg-slate-100 border border-slate-200 text-slate-600' : 'bg-[#312e81] hover:bg-[#1e1b4b] text-white'">
                   {{ person.followed ? 'Following' : 'Follow' }}
                 </button>
               </div>
@@ -718,7 +718,7 @@ const hasAddedSocial = computed(() => {
             </div>
 
             <button v-if="isEditingLocation" @click="saveLocation"
-              class="text-xs font-bold text-[#024731] hover:underline cursor-pointer">Save</button>
+              class="text-xs font-bold text-[#312e81] hover:underline cursor-pointer">Save</button>
             <button v-else @click="isEditingLocation = true"
               class="text-xs font-bold text-slate-500 hover:text-slate-800 cursor-pointer">
               {{ userInfo.location ? 'Edit' : '+ Add' }}
@@ -732,14 +732,14 @@ const hasAddedSocial = computed(() => {
               <div class="flex-1 min-w-0">
                 <span class="text-xs font-bold text-slate-800">Education</span>
                 <input v-if="isEditingEducation" type="text" v-model="tempEducation"
-                  class="w-full mt-1 px-3 py-1.5 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#024731]" />
+                  class="w-full mt-1 px-3 py-1.5 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#312e81]" />
                 <p v-else-if="userInfo.education" class="text-slate-500 text-[11px] truncate mt-0.5 font-semibold">{{
                   userInfo.education }}</p>
               </div>
             </div>
 
             <button v-if="isEditingEducation" @click="saveEducation"
-              class="text-xs font-bold text-[#024731] hover:underline cursor-pointer">Save</button>
+              class="text-xs font-bold text-[#312e81] hover:underline cursor-pointer">Save</button>
             <button v-else @click="isEditingEducation = true"
               class="text-xs font-bold text-slate-500 hover:text-slate-800 cursor-pointer">
               {{ userInfo.education ? 'Edit' : '+ Add' }}
@@ -753,14 +753,14 @@ const hasAddedSocial = computed(() => {
               <div class="flex-1 min-w-0">
                 <span class="text-xs font-bold text-slate-800">Work</span>
                 <input v-if="isEditingWork" type="text" v-model="tempWork"
-                  class="w-full mt-1 px-3 py-1.5 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#024731]" />
+                  class="w-full mt-1 px-3 py-1.5 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#312e81]" />
                 <p v-else-if="userInfo.work" class="text-slate-500 text-[11px] truncate mt-0.5 font-semibold">{{
                   userInfo.work }}</p>
               </div>
             </div>
 
             <button v-if="isEditingWork" @click="saveWork"
-              class="text-xs font-bold text-[#024731] hover:underline cursor-pointer">Save</button>
+              class="text-xs font-bold text-[#312e81] hover:underline cursor-pointer">Save</button>
             <button v-else @click="isEditingWork = true"
               class="text-xs font-bold text-slate-500 hover:text-slate-800 cursor-pointer">
               {{ userInfo.work ? 'Edit' : '+ Add' }}
@@ -774,14 +774,14 @@ const hasAddedSocial = computed(() => {
               <div class="flex-1 min-w-0">
                 <span class="text-xs font-bold text-slate-800">Birthday</span>
                 <input v-if="isEditingBirthday" type="date" v-model="tempBirthday"
-                  class="w-full mt-1 px-3 py-1.5 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#024731]" />
+                  class="w-full mt-1 px-3 py-1.5 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#312e81]" />
                 <p v-else-if="userInfo.birthday" class="text-slate-500 text-[11px] truncate mt-0.5 font-semibold">{{
                   userInfo.birthday }}</p>
               </div>
             </div>
 
             <button v-if="isEditingBirthday" @click="saveBirthday"
-              class="text-xs font-bold text-[#024731] hover:underline cursor-pointer">Save</button>
+              class="text-xs font-bold text-[#312e81] hover:underline cursor-pointer">Save</button>
             <button v-else @click="isEditingBirthday = true"
               class="text-xs font-bold text-slate-500 hover:text-slate-800 cursor-pointer">
               {{ userInfo.birthday ? 'Edit' : '+ Add' }}
@@ -793,7 +793,7 @@ const hasAddedSocial = computed(() => {
         <!-- Done Footer button (Screenshot 2 bottom right) -->
         <div class="border-t border-slate-50 pt-4 flex justify-end">
           <button @click="showInfoModal = false"
-            class="bg-[#024731] hover:bg-[#013424] text-white text-xs font-bold py-2.5 px-6 rounded-full cursor-pointer transition-all">
+            class="bg-[#312e81] hover:bg-[#1e1b4b] text-white text-xs font-bold py-2.5 px-6 rounded-full cursor-pointer transition-all">
             Done
           </button>
         </div>
@@ -843,7 +843,7 @@ const hasAddedSocial = computed(() => {
               </div>
             </div>
             <button v-if="isEditingSocial.instagram" @click="saveSocial('instagram')"
-              class="text-xs font-bold text-[#024731] hover:underline cursor-pointer">Save</button>
+              class="text-xs font-bold text-[#312e81] hover:underline cursor-pointer">Save</button>
             <button v-else @click="isEditingSocial.instagram = true"
               class="text-xs font-bold text-slate-500 hover:text-slate-800 cursor-pointer">
               {{ socialHandles.instagram ? 'Edit' : '+ Add' }}
@@ -859,13 +859,13 @@ const hasAddedSocial = computed(() => {
               <div class="flex-1 min-w-0">
                 <span class="text-xs font-bold text-slate-800">TikTok</span>
                 <input v-if="isEditingSocial.tiktok" type="text" v-model="tempSocial.tiktok" placeholder="@username"
-                  class="w-full mt-1 px-3 py-1 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#024731]" />
+                  class="w-full mt-1 px-3 py-1 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#312e81]" />
                 <p v-else-if="socialHandles.tiktok" class="text-slate-500 text-[11px] truncate mt-0.5 font-semibold">{{
                   socialHandles.tiktok }}</p>
               </div>
             </div>
             <button v-if="isEditingSocial.tiktok" @click="saveSocial('tiktok')"
-              class="text-xs font-bold text-[#024731] hover:underline cursor-pointer">Save</button>
+              class="text-xs font-bold text-[#312e81] hover:underline cursor-pointer">Save</button>
             <button v-else @click="isEditingSocial.tiktok = true"
               class="text-xs font-bold text-slate-500 hover:text-slate-800 cursor-pointer">
               {{ socialHandles.tiktok ? 'Edit' : '+ Add' }}
@@ -881,13 +881,13 @@ const hasAddedSocial = computed(() => {
               <div class="flex-1 min-w-0">
                 <span class="text-xs font-bold text-slate-800">X (Twitter)</span>
                 <input v-if="isEditingSocial.x" type="text" v-model="tempSocial.x" placeholder="@username"
-                  class="w-full mt-1 px-3 py-1 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#024731]" />
+                  class="w-full mt-1 px-3 py-1 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#312e81]" />
                 <p v-else-if="socialHandles.x" class="text-slate-500 text-[11px] truncate mt-0.5 font-semibold">{{
                   socialHandles.x }}</p>
               </div>
             </div>
             <button v-if="isEditingSocial.x" @click="saveSocial('x')"
-              class="text-xs font-bold text-[#024731] hover:underline cursor-pointer">Save</button>
+              class="text-xs font-bold text-[#312e81] hover:underline cursor-pointer">Save</button>
             <button v-else @click="isEditingSocial.x = true"
               class="text-xs font-bold text-slate-500 hover:text-slate-800 cursor-pointer">
               {{ socialHandles.x ? 'Edit' : '+ Add' }}
@@ -904,14 +904,14 @@ const hasAddedSocial = computed(() => {
                 <span class="text-xs font-bold text-slate-800">Facebook</span>
                 <input v-if="isEditingSocial.facebook" type="text" v-model="tempSocial.facebook"
                   placeholder="profile URL"
-                  class="w-full mt-1 px-3 py-1 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#024731]" />
+                  class="w-full mt-1 px-3 py-1 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#312e81]" />
                 <p v-else-if="socialHandles.facebook" class="text-slate-500 text-[11px] truncate mt-0.5 font-semibold">
                   {{
                     socialHandles.facebook }}</p>
               </div>
             </div>
             <button v-if="isEditingSocial.facebook" @click="saveSocial('facebook')"
-              class="text-xs font-bold text-[#024731] hover:underline cursor-pointer">Save</button>
+              class="text-xs font-bold text-[#312e81] hover:underline cursor-pointer">Save</button>
             <button v-else @click="isEditingSocial.facebook = true"
               class="text-xs font-bold text-slate-500 hover:text-slate-800 cursor-pointer">
               {{ socialHandles.facebook ? 'Edit' : '+ Add' }}
@@ -928,14 +928,14 @@ const hasAddedSocial = computed(() => {
                 <span class="text-xs font-bold text-slate-800">Linktree</span>
                 <input v-if="isEditingSocial.linktree" type="text" v-model="tempSocial.linktree"
                   placeholder="linktree URL"
-                  class="w-full mt-1 px-3 py-1 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#024731]" />
+                  class="w-full mt-1 px-3 py-1 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#312e81]" />
                 <p v-else-if="socialHandles.linktree" class="text-slate-500 text-[11px] truncate mt-0.5 font-semibold">
                   {{
                     socialHandles.linktree }}</p>
               </div>
             </div>
             <button v-if="isEditingSocial.linktree" @click="saveSocial('linktree')"
-              class="text-xs font-bold text-[#024731] hover:underline cursor-pointer">Save</button>
+              class="text-xs font-bold text-[#312e81] hover:underline cursor-pointer">Save</button>
             <button v-else @click="isEditingSocial.linktree = true"
               class="text-xs font-bold text-slate-500 hover:text-slate-800 cursor-pointer">
               {{ socialHandles.linktree ? 'Edit' : '+ Add' }}
@@ -952,13 +952,13 @@ const hasAddedSocial = computed(() => {
                 <span class="text-xs font-bold text-slate-800">YouTube</span>
                 <input v-if="isEditingSocial.youtube" type="text" v-model="tempSocial.youtube"
                   placeholder="channel name"
-                  class="w-full mt-1 px-3 py-1 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#024731]" />
+                  class="w-full mt-1 px-3 py-1 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#312e81]" />
                 <p v-else-if="socialHandles.youtube" class="text-slate-500 text-[11px] truncate mt-0.5 font-semibold">{{
                   socialHandles.youtube }}</p>
               </div>
             </div>
             <button v-if="isEditingSocial.youtube" @click="saveSocial('youtube')"
-              class="text-xs font-bold text-[#024731] hover:underline cursor-pointer">Save</button>
+              class="text-xs font-bold text-[#312e81] hover:underline cursor-pointer">Save</button>
             <button v-else @click="isEditingSocial.youtube = true"
               class="text-xs font-bold text-slate-500 hover:text-slate-800 cursor-pointer">
               {{ socialHandles.youtube ? 'Edit' : '+ Add' }}
@@ -975,14 +975,14 @@ const hasAddedSocial = computed(() => {
                 <span class="text-xs font-bold text-slate-800">LinkedIn</span>
                 <input v-if="isEditingSocial.linkedin" type="text" v-model="tempSocial.linkedin"
                   placeholder="profile URL"
-                  class="w-full mt-1 px-3 py-1 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#024731]" />
+                  class="w-full mt-1 px-3 py-1 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#312e81]" />
                 <p v-else-if="socialHandles.linkedin" class="text-slate-500 text-[11px] truncate mt-0.5 font-semibold">
                   {{
                     socialHandles.linkedin }}</p>
               </div>
             </div>
             <button v-if="isEditingSocial.linkedin" @click="saveSocial('linkedin')"
-              class="text-xs font-bold text-[#024731] hover:underline cursor-pointer">Save</button>
+              class="text-xs font-bold text-[#312e81] hover:underline cursor-pointer">Save</button>
             <button v-else @click="isEditingSocial.linkedin = true"
               class="text-xs font-bold text-slate-500 hover:text-slate-800 cursor-pointer">
               {{ socialHandles.linkedin ? 'Edit' : '+ Add' }}
@@ -998,13 +998,13 @@ const hasAddedSocial = computed(() => {
               <div class="flex-1 min-w-0">
                 <span class="text-xs font-bold text-slate-800">Twitch</span>
                 <input v-if="isEditingSocial.twitch" type="text" v-model="tempSocial.twitch" placeholder="username"
-                  class="w-full mt-1 px-3 py-1 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#024731]" />
+                  class="w-full mt-1 px-3 py-1 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#312e81]" />
                 <p v-else-if="socialHandles.twitch" class="text-slate-500 text-[11px] truncate mt-0.5 font-semibold">{{
                   socialHandles.twitch }}</p>
               </div>
             </div>
             <button v-if="isEditingSocial.twitch" @click="saveSocial('twitch')"
-              class="text-xs font-bold text-[#024731] hover:underline cursor-pointer">Save</button>
+              class="text-xs font-bold text-[#312e81] hover:underline cursor-pointer">Save</button>
             <button v-else @click="isEditingSocial.twitch = true"
               class="text-xs font-bold text-slate-500 hover:text-slate-800 cursor-pointer">
               {{ socialHandles.twitch ? 'Edit' : '+ Add' }}
@@ -1021,13 +1021,13 @@ const hasAddedSocial = computed(() => {
               <div class="flex-1 min-w-0">
                 <span class="text-xs font-bold text-slate-800">Pillar</span>
                 <input v-if="isEditingSocial.pillar" type="text" v-model="tempSocial.pillar" placeholder="pillar page"
-                  class="w-full mt-1 px-3 py-1 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#024731]" />
+                  class="w-full mt-1 px-3 py-1 border border-slate-200 rounded-lg text-xs font-semibold focus:outline-none focus:ring-1 focus:ring-[#312e81]" />
                 <p v-else-if="socialHandles.pillar" class="text-slate-500 text-[11px] truncate mt-0.5 font-semibold">{{
                   socialHandles.pillar }}</p>
               </div>
             </div>
             <button v-if="isEditingSocial.pillar" @click="saveSocial('pillar')"
-              class="text-xs font-bold text-[#024731] hover:underline cursor-pointer">Save</button>
+              class="text-xs font-bold text-[#312e81] hover:underline cursor-pointer">Save</button>
             <button v-else @click="isEditingSocial.pillar = true"
               class="text-xs font-bold text-slate-500 hover:text-slate-800 cursor-pointer">
               {{ socialHandles.pillar ? 'Edit' : '+ Add' }}
@@ -1039,7 +1039,7 @@ const hasAddedSocial = computed(() => {
         <!-- Done Footer button -->
         <div class="border-t border-slate-50 pt-4 flex justify-end">
           <button @click="showSocialModal = false"
-            class="bg-[#0f2e24] hover:bg-[#1a3f33] text-white text-xs font-bold py-2.5 px-6 rounded-full cursor-pointer">
+            class="bg-[#312e81] hover:bg-[#1e1b4b] text-white text-xs font-bold py-2.5 px-6 rounded-full cursor-pointer">
             Done
           </button>
         </div>
@@ -1047,7 +1047,7 @@ const hasAddedSocial = computed(() => {
       <!-- Toast Notification -->
       <div v-if="showToast"
         class="fixed bottom-6 right-6 bg-slate-900 text-white text-xs font-bold px-4 py-3 rounded-xl shadow-lg flex items-center gap-2 z-50 animate-bounce">
-        <iconify-icon icon="ph:check-circle-bold" class="text-[#02a95c] text-base"></iconify-icon>
+        <iconify-icon icon="ph:check-circle-bold" class="text-[#4f46e5] text-base"></iconify-icon>
         <span>{{ toastMsg }}</span>
       </div>
 

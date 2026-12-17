@@ -101,7 +101,7 @@ const handleRequestWithdrawal = async () => {
 const formatStatus = (status: string) => {
   switch (status) {
     case 'completed':
-      return { label: 'Completed', class: 'bg-emerald-50 text-emerald-700 border-emerald-200' }
+      return { label: 'Completed', class: 'bg-indigo-50 text-indigo-700 border-indigo-200' }
     case 'processing':
       return { label: 'Processing', class: 'bg-blue-50 text-blue-700 border-blue-200' }
     case 'failed':
@@ -124,18 +124,18 @@ const formatStatus = (status: string) => {
       </div>
 
       <button @click="openWithdrawModal"
-        class="bg-[#024731] hover:bg-[#013424] text-white font-extrabold text-xs px-6 py-3 rounded-full transition-all shadow-md self-start sm:self-auto cursor-pointer">
+        class="bg-[#312e81] hover:bg-[#1e1b4b] text-white font-extrabold text-xs px-6 py-3 rounded-full transition-all shadow-md self-start sm:self-auto cursor-pointer">
         Request Payout
       </button>
     </div>
 
     <!-- Balance Banner -->
     <div
-      class="bg-gradient-to-r from-[#edfce0] via-emerald-50 to-white border border-[#bbf770] rounded-3xl p-6 shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      class="bg-gradient-to-r from-[#e0e7ff] via-indigo-50 to-white border border-[#c7d2fe] rounded-3xl p-6 shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
       <div>
         <span class="text-xs font-bold text-slate-500 uppercase tracking-wider block mb-1">Available Campaign
           Balance</span>
-        <h3 class="text-3xl font-black text-[#024731]">
+        <h3 class="text-3xl font-black text-[#312e81]">
           {{ currency }} {{ Number(raisedAmount).toLocaleString() }}
         </h3>
         <p class="text-[11px] text-slate-500 font-semibold mt-1">
@@ -144,7 +144,7 @@ const formatStatus = (status: string) => {
       </div>
 
       <button @click="openWithdrawModal"
-        class="bg-white border border-slate-200 hover:border-[#024731] text-[#024731] font-extrabold text-xs px-5 py-2.5 rounded-full transition-all shadow-xs cursor-pointer">
+        class="bg-white border border-slate-200 hover:border-[#312e81] text-[#312e81] font-extrabold text-xs px-5 py-2.5 rounded-full transition-all shadow-xs cursor-pointer">
         Withdraw Funds
       </button>
     </div>
@@ -154,13 +154,13 @@ const formatStatus = (status: string) => {
       <div class="flex items-center justify-between">
         <h3 class="text-base font-extrabold text-slate-900">Withdrawal History</h3>
         <button @click="fetchWithdrawals"
-          class="text-xs font-bold text-[#024731] hover:underline cursor-pointer">Refresh</button>
+          class="text-xs font-bold text-[#312e81] hover:underline cursor-pointer">Refresh</button>
       </div>
 
       <!-- Loading State -->
       <div v-if="isLoading" class="p-8 text-center bg-white rounded-2xl border border-slate-100">
         <span
-          class="h-6 w-6 border-2 border-[#024731] border-t-transparent rounded-full animate-spin inline-block mb-2"></span>
+          class="h-6 w-6 border-2 border-[#312e81] border-t-transparent rounded-full animate-spin inline-block mb-2"></span>
         <p class="text-xs font-bold text-slate-500">Loading payout records...</p>
       </div>
 
@@ -170,7 +170,7 @@ const formatStatus = (status: string) => {
           class="bg-white border border-slate-100 rounded-2xl p-5 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div class="flex items-center gap-4">
             <div
-              class="w-10 h-10 rounded-xl bg-emerald-50 text-[#024731] flex items-center justify-center font-bold text-base shrink-0">
+              class="w-10 h-10 rounded-xl bg-indigo-50 text-[#312e81] flex items-center justify-center font-bold text-base shrink-0">
               <iconify-icon icon="ph:bank-bold"></iconify-icon>
             </div>
             <div>
@@ -191,7 +191,7 @@ const formatStatus = (status: string) => {
           </div>
 
           <div class="text-right text-xs font-semibold text-slate-500">
-            <span v-if="w.status === 'completed'" class="text-emerald-700 font-bold">Disbursed</span>
+            <span v-if="w.status === 'completed'" class="text-indigo-700 font-bold">Disbursed</span>
             <span v-else-if="w.status === 'processing'" class="text-blue-700 font-bold">In transit</span>
             <span v-else class="text-amber-700 font-bold">Reviewing</span>
           </div>
@@ -208,7 +208,7 @@ const formatStatus = (status: string) => {
           bank.
         </p>
         <button @click="openWithdrawModal"
-          class="bg-[#024731] hover:bg-[#013424] text-white font-bold text-xs px-5 py-2.5 rounded-full shadow-xs cursor-pointer">
+          class="bg-[#312e81] hover:bg-[#1e1b4b] text-white font-bold text-xs px-5 py-2.5 rounded-full shadow-xs cursor-pointer">
           Request First Withdrawal
         </button>
       </div>
@@ -227,7 +227,7 @@ const formatStatus = (status: string) => {
         <!-- Success view -->
         <div v-if="submitSuccess" class="py-8 text-center">
           <div
-            class="w-14 h-14 rounded-full bg-[#edfce0] border border-[#bbf770] flex items-center justify-center text-3xl mb-3 text-[#02a95c] mx-auto">
+            class="w-14 h-14 rounded-full bg-[#e0e7ff] border border-[#c7d2fe] flex items-center justify-center text-3xl mb-3 text-[#4f46e5] mx-auto">
             <iconify-icon icon="ph:check-circle-fill"></iconify-icon>
           </div>
           <h3 class="text-xl font-bold text-slate-900 mb-1">Withdrawal Requested!</h3>
@@ -252,7 +252,7 @@ const formatStatus = (status: string) => {
             <div>
               <label class="block text-xs font-bold text-slate-700 mb-1">Withdrawal Amount</label>
               <div
-                class="relative rounded-xl border border-slate-200 overflow-hidden focus-within:ring-2 focus-within:ring-[#024731]">
+                class="relative rounded-xl border border-slate-200 overflow-hidden focus-within:ring-2 focus-within:ring-[#312e81]">
                 <span class="absolute left-3 top-3 text-xs font-bold text-slate-500">{{ currency }}</span>
                 <input type="number" v-model="withdrawAmount" required min="5000"
                   class="w-full pl-14 pr-4 py-2.5 text-sm font-bold text-slate-900 focus:outline-none" />
@@ -265,19 +265,19 @@ const formatStatus = (status: string) => {
               <div class="grid grid-cols-3 gap-2">
                 <button type="button" @click="payoutMethod = 'momo_mtn'"
                   class="py-2.5 px-2 rounded-xl border font-bold text-xs flex flex-col items-center gap-1 transition-all cursor-pointer"
-                  :class="payoutMethod === 'momo_mtn' ? 'bg-[#edfce0] border-[#024731] text-[#024731]' : 'border-slate-200 text-slate-600'">
+                  :class="payoutMethod === 'momo_mtn' ? 'bg-[#e0e7ff] border-[#312e81] text-[#312e81]' : 'border-slate-200 text-slate-600'">
                   <iconify-icon icon="ph:device-mobile-bold" class="text-base"></iconify-icon>
                   <span>MTN MoMo</span>
                 </button>
                 <button type="button" @click="payoutMethod = 'momo_airtel'"
                   class="py-2.5 px-2 rounded-xl border font-bold text-xs flex flex-col items-center gap-1 transition-all cursor-pointer"
-                  :class="payoutMethod === 'momo_airtel' ? 'bg-[#edfce0] border-[#024731] text-[#024731]' : 'border-slate-200 text-slate-600'">
+                  :class="payoutMethod === 'momo_airtel' ? 'bg-[#e0e7ff] border-[#312e81] text-[#312e81]' : 'border-slate-200 text-slate-600'">
                   <iconify-icon icon="ph:device-mobile-bold" class="text-base"></iconify-icon>
                   <span>Airtel Money</span>
                 </button>
                 <button type="button" @click="payoutMethod = 'bank'"
                   class="py-2.5 px-2 rounded-xl border font-bold text-xs flex flex-col items-center gap-1 transition-all cursor-pointer"
-                  :class="payoutMethod === 'bank' ? 'bg-[#edfce0] border-[#024731] text-[#024731]' : 'border-slate-200 text-slate-600'">
+                  :class="payoutMethod === 'bank' ? 'bg-[#e0e7ff] border-[#312e81] text-[#312e81]' : 'border-slate-200 text-slate-600'">
                   <iconify-icon icon="ph:bank-bold" class="text-base"></iconify-icon>
                   <span>Bank Account</span>
                 </button>
@@ -291,25 +291,25 @@ const formatStatus = (status: string) => {
               </label>
               <input type="text" v-model="accountNumber" required
                 :placeholder="payoutMethod === 'bank' ? 'e.g. 010203040506' : '+256 700 000 000'"
-                class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#024731] text-xs font-semibold" />
+                class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#312e81] text-xs font-semibold" />
             </div>
 
             <!-- Optional Bank Name if Bank -->
             <div v-if="payoutMethod === 'bank'">
               <label class="block text-xs font-bold text-slate-700 mb-1">Bank Name</label>
               <input type="text" v-model="bankName" placeholder="e.g. Stanbic Bank Uganda"
-                class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#024731] text-xs font-semibold" />
+                class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#312e81] text-xs font-semibold" />
             </div>
 
             <!-- Account Name -->
             <div>
               <label class="block text-xs font-bold text-slate-700 mb-1">Account Holder Name</label>
               <input type="text" v-model="accountName" placeholder="Full legal name"
-                class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#024731] text-xs font-semibold" />
+                class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#312e81] text-xs font-semibold" />
             </div>
 
             <button type="submit" :disabled="isSubmitting"
-              class="w-full mt-2 py-3 bg-[#024731] hover:bg-[#013424] text-white font-bold text-xs rounded-xl shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer">
+              class="w-full mt-2 py-3 bg-[#312e81] hover:bg-[#1e1b4b] text-white font-bold text-xs rounded-xl shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer">
               <span v-if="isSubmitting"
                 class="h-4 w-4 border-2 border-white border-t-transparent rounded-full animate-spin"></span>
               <span>Submit Withdrawal Request</span>

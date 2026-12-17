@@ -83,15 +83,15 @@ const getLocation = (c: BackendCampaign) => {
         </div>
         <button 
           @click="startFundraiser" 
-          class="bg-[#024731] hover:bg-[#013424] text-white font-extrabold text-xs px-6 py-3 rounded-full transition-all shadow-md cursor-pointer font-sans"
+          class="bg-[#312e81] hover:bg-[#1e1b4b] text-white font-extrabold text-xs px-6 py-3 rounded-full transition-all shadow-md cursor-pointer font-sans"
         >
-          Start a HelpFund
+          Start a Fundraiser
         </button>
       </div>
 
       <!-- Auth Required Screen if not logged in -->
       <div v-if="!authStore.isLoggedIn" class="bg-white border border-slate-200 rounded-3xl p-12 text-center flex flex-col items-center justify-center shadow-xs">
-        <div class="w-16 h-16 rounded-full bg-emerald-50 text-[#024731] flex items-center justify-center text-2xl mb-4">
+        <div class="w-16 h-16 rounded-full bg-indigo-50 text-[#312e81] flex items-center justify-center text-2xl mb-4">
           <iconify-icon icon="fa6-solid:lock"></iconify-icon>
         </div>
         <h3 class="font-extrabold text-slate-900 text-lg mb-1">Sign in to view your fundraisers</h3>
@@ -99,7 +99,7 @@ const getLocation = (c: BackendCampaign) => {
           You need to be logged into your HelpFund account to see your active campaigns and donations.
         </p>
         <div class="flex gap-3">
-          <RouterLink to="/login" class="bg-[#024731] hover:bg-[#013424] text-white font-bold text-xs px-6 py-2.5 rounded-full transition-all shadow-sm">
+          <RouterLink to="/login" class="bg-[#312e81] hover:bg-[#1e1b4b] text-white font-bold text-xs px-6 py-2.5 rounded-full transition-all shadow-sm">
             Sign In
           </RouterLink>
           <RouterLink to="/signup" class="bg-white border border-slate-200 hover:border-slate-400 text-slate-700 font-bold text-xs px-6 py-2.5 rounded-full transition-all">
@@ -110,7 +110,7 @@ const getLocation = (c: BackendCampaign) => {
 
       <!-- Loading State -->
       <div v-else-if="isLoading" class="p-16 text-center">
-        <span class="h-8 w-8 border-3 border-[#024731] border-t-transparent rounded-full animate-spin inline-block mb-3"></span>
+        <span class="h-8 w-8 border-3 border-[#312e81] border-t-transparent rounded-full animate-spin inline-block mb-3"></span>
         <p class="text-sm font-bold text-slate-600">Loading your fundraisers...</p>
       </div>
 
@@ -140,7 +140,7 @@ const getLocation = (c: BackendCampaign) => {
                   <h4 class="font-extrabold text-slate-900 text-base">{{ campaign.title }}</h4>
                   <span 
                     class="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full tracking-wider"
-                    :class="campaign.status === 'active' ? 'bg-emerald-50 text-emerald-700 border border-emerald-200' : 'bg-amber-50 text-amber-700 border border-amber-200'"
+                    :class="campaign.status === 'active' ? 'bg-indigo-50 text-indigo-700 border border-indigo-200' : 'bg-amber-50 text-amber-700 border border-amber-200'"
                   >
                     {{ campaign.status }}
                   </span>
@@ -155,13 +155,13 @@ const getLocation = (c: BackendCampaign) => {
             <div class="flex items-center gap-3 w-full md:w-auto justify-end">
               <button 
                 @click="manageCampaign(campaign.id)"
-                class="border border-slate-200 text-slate-800 hover:bg-[#edfce0]/50 hover:border-[#024731] font-bold text-xs px-6 py-2.5 rounded-full transition-all shadow-xs cursor-pointer font-sans"
+                class="border border-slate-200 text-slate-800 hover:bg-[#e0e7ff]/50 hover:border-[#312e81] font-bold text-xs px-6 py-2.5 rounded-full transition-all shadow-xs cursor-pointer font-sans"
               >
                 Manage
               </button>
               <button 
                 @click="viewCampaign(campaign.id)"
-                class="border border-slate-200 text-slate-800 hover:bg-[#edfce0]/50 hover:border-[#024731] font-bold text-xs px-6 py-2.5 rounded-full transition-all shadow-xs cursor-pointer font-sans"
+                class="border border-slate-200 text-slate-800 hover:bg-[#e0e7ff]/50 hover:border-[#312e81] font-bold text-xs px-6 py-2.5 rounded-full transition-all shadow-xs cursor-pointer font-sans"
               >
                 View
               </button>
@@ -178,9 +178,9 @@ const getLocation = (c: BackendCampaign) => {
           </p>
           <button 
             @click="startFundraiser" 
-            class="bg-[#024731] hover:bg-[#013424] text-white font-extrabold text-xs px-6 py-3 rounded-full transition-all shadow-md cursor-pointer font-sans"
+            class="bg-[#312e81] hover:bg-[#1e1b4b] text-white font-extrabold text-xs px-6 py-3 rounded-full transition-all shadow-md cursor-pointer font-sans"
           >
-            Start a HelpFund
+            Start a Fundraiser
           </button>
         </div>
       </div>

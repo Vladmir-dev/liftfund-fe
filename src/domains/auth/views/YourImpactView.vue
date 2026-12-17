@@ -77,7 +77,7 @@ const getCampaignCover = (d: DonorDonationRecord) => {
 const getStatusBadge = (status: string) => {
   switch (status?.toLowerCase()) {
     case 'succeeded':
-      return { label: 'Completed', class: 'bg-emerald-50 text-emerald-700 border-emerald-200' }
+      return { label: 'Completed', class: 'bg-indigo-50 text-indigo-700 border-indigo-200' }
     case 'pending':
       return { label: 'Processing', class: 'bg-amber-50 text-amber-700 border-amber-200' }
     case 'failed':
@@ -116,7 +116,7 @@ const formatDate = (dateStr?: string) => {
 
       <!-- Loading State -->
       <div v-if="isLoading" class="py-8 flex flex-col items-center">
-        <span class="h-8 w-8 border-3 border-[#024731] border-t-transparent rounded-full animate-spin mb-3"></span>
+        <span class="h-8 w-8 border-3 border-[#312e81] border-t-transparent rounded-full animate-spin mb-3"></span>
         <span class="text-xs font-semibold text-slate-500">Loading your impact summary...</span>
       </div>
 
@@ -133,14 +133,14 @@ const formatDate = (dateStr?: string) => {
         <div class="bg-white rounded-3xl border border-slate-100 shadow-sm w-full grid grid-cols-2 divide-x divide-slate-100 p-6 mb-8 text-center sm:text-left">
           <div class="p-4 flex flex-col items-center sm:items-start">
             <div class="flex items-center gap-2 text-slate-700 font-extrabold text-xl mb-1">
-              <iconify-icon icon="lucide:heart-handshake" class="text-[#02a95c]"></iconify-icon>
+              <iconify-icon icon="lucide:heart-handshake" class="text-[#4f46e5]"></iconify-icon>
               <span>{{ metrics.totalDonations }}</span>
             </div>
             <span class="text-slate-400 text-xs font-semibold">Donations made</span>
           </div>
           <div class="p-4 flex flex-col items-center sm:items-start pl-8">
             <div class="flex items-center gap-2 text-slate-700 font-extrabold text-xl mb-1">
-              <iconify-icon icon="lucide:folder-heart" class="text-emerald-700"></iconify-icon>
+              <iconify-icon icon="lucide:folder-heart" class="text-indigo-700"></iconify-icon>
               <span>{{ metrics.totalCampaigns }}</span>
             </div>
             <span class="text-slate-400 text-xs font-semibold">Fundraisers organized</span>
@@ -148,14 +148,14 @@ const formatDate = (dateStr?: string) => {
         </div>
 
         <!-- Green CTA Callout Banner -->
-        <div class="bg-[#0f2e24] text-white rounded-3xl p-8 w-full text-left mb-12 flex flex-col sm:flex-row justify-between sm:items-center gap-6 shadow-sm">
+        <div class="bg-[#312e81] text-white rounded-3xl p-8 w-full text-left mb-12 flex flex-col sm:flex-row justify-between sm:items-center gap-6 shadow-sm">
           <div>
             <h3 class="font-extrabold text-lg mb-2">Continue making a difference</h3>
-            <p class="text-emerald-100 text-xs sm:text-sm leading-relaxed max-w-md">
+            <p class="text-indigo-100 text-xs sm:text-sm leading-relaxed max-w-md">
               Discover verified fundraisers in Uganda needing urgent support today.
             </p>
           </div>
-          <button @click="findFundraisers" class="bg-white hover:bg-emerald-50 text-[#0f2e24] font-bold px-6 py-3 rounded-full text-xs transition-colors shrink-0 cursor-pointer shadow-sm">
+          <button @click="findFundraisers" class="bg-white hover:bg-indigo-50 text-[#312e81] font-bold px-6 py-3 rounded-full text-xs transition-colors shrink-0 cursor-pointer shadow-sm">
             Find a fundraiser &gt;
           </button>
         </div>
@@ -167,11 +167,11 @@ const formatDate = (dateStr?: string) => {
           <!-- Tab toggles -->
           <div class="flex items-center gap-2 border-b border-slate-100 pb-3 mb-6">
             <button @click="activeActivityTab = 'donation'" class="px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all cursor-pointer"
-              :class="activeActivityTab === 'donation' ? 'bg-[#024731] text-white' : 'text-slate-500 hover:text-slate-800'">
+              :class="activeActivityTab === 'donation' ? 'bg-[#312e81] text-white' : 'text-slate-500 hover:text-slate-800'">
               Donations ({{ donations.length }})
             </button>
             <button @click="activeActivityTab = 'share'" class="px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all cursor-pointer"
-              :class="activeActivityTab === 'share' ? 'bg-[#024731] text-white' : 'text-slate-500 hover:text-slate-800'">
+              :class="activeActivityTab === 'share' ? 'bg-[#312e81] text-white' : 'text-slate-500 hover:text-slate-800'">
               Share &amp; Advocate
             </button>
           </div>
@@ -192,7 +192,7 @@ const formatDate = (dateStr?: string) => {
                   <div class="min-w-0 flex-1">
                     <h4
                       @click="viewCampaign(d.campaignId)"
-                      class="text-sm font-bold text-slate-900 truncate hover:text-[#024731] cursor-pointer">
+                      class="text-sm font-bold text-slate-900 truncate hover:text-[#312e81] cursor-pointer">
                       {{ d.campaignTitle || 'HelpFund Fundraiser' }}
                     </h4>
                     <div class="flex items-center gap-2 text-xs text-slate-400 mt-1">
@@ -220,7 +220,7 @@ const formatDate = (dateStr?: string) => {
 
             <!-- Empty Donations State -->
             <div v-else class="py-16 text-center flex flex-col items-center">
-              <div class="w-14 h-14 rounded-full bg-emerald-50 text-[#024731] flex items-center justify-center text-2xl mb-3">
+              <div class="w-14 h-14 rounded-full bg-indigo-50 text-[#312e81] flex items-center justify-center text-2xl mb-3">
                 <iconify-icon icon="lucide:heart"></iconify-icon>
               </div>
               <h4 class="text-sm font-bold text-slate-800 mb-1">No donations yet</h4>
@@ -229,7 +229,7 @@ const formatDate = (dateStr?: string) => {
               </p>
               <button
                 @click="findFundraisers"
-                class="bg-[#024731] hover:bg-[#013424] text-white font-bold text-xs px-5 py-2.5 rounded-full shadow-sm transition-all cursor-pointer">
+                class="bg-[#312e81] hover:bg-[#1e1b4b] text-white font-bold text-xs px-5 py-2.5 rounded-full shadow-sm transition-all cursor-pointer">
                 Explore Fundraisers
               </button>
             </div>

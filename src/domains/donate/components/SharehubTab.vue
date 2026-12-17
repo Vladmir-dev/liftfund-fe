@@ -21,7 +21,7 @@ const handleCopyLink = () => {
     <!-- Header Row -->
     <div class="flex items-center justify-between">
       <h2 class="text-2xl font-black text-slate-900">Sharehub</h2>
-      <button @click="handleCopyLink" class="bg-[#0f2e24] hover:bg-[#153f31] text-white font-extrabold text-xs px-5 py-2.5 rounded-full transition-all shadow-md cursor-pointer font-sans">
+      <button @click="handleCopyLink" class="bg-[#312e81] hover:bg-[#1e1b4b] text-white font-extrabold text-xs px-5 py-2.5 rounded-full transition-all shadow-md cursor-pointer font-sans">
         Share fundraiser
       </button>
     </div>
@@ -34,7 +34,7 @@ const handleCopyLink = () => {
     <div class="flex items-center justify-center gap-4 py-2 border-y border-slate-100/50">
       <!-- Copy Link -->
       <button @click="handleCopyLink" class="flex flex-col items-center gap-1.5 cursor-pointer group">
-        <div class="w-10 h-10 rounded-full bg-emerald-50 text-emerald-700 hover:bg-emerald-100 flex items-center justify-center transition-colors">
+        <div class="w-10 h-10 rounded-full bg-indigo-50 text-indigo-700 hover:bg-indigo-100 flex items-center justify-center transition-colors">
           <iconify-icon icon="ph:link-bold" class="text-base"></iconify-icon>
         </div>
         <span class="text-[9px] font-bold text-slate-500 group-hover:text-slate-700">Copy link</span>
@@ -42,7 +42,7 @@ const handleCopyLink = () => {
 
       <!-- WhatsApp -->
       <button class="flex flex-col items-center gap-1.5 cursor-pointer group">
-        <div class="w-10 h-10 rounded-full bg-emerald-500 text-white hover:bg-emerald-600 flex items-center justify-center transition-colors">
+        <div class="w-10 h-10 rounded-full bg-indigo-500 text-white hover:bg-indigo-600 flex items-center justify-center transition-colors">
           <iconify-icon icon="ph:whatsapp-logo-fill" class="text-lg"></iconify-icon>
         </div>
         <span class="text-[9px] font-bold text-slate-500 group-hover:text-slate-700">WhatsApp</span>
@@ -89,10 +89,10 @@ const handleCopyLink = () => {
           <h4 class="font-extrabold text-slate-900 text-sm mb-1 leading-snug">{{ title }}</h4>
           <p class="text-[10px] text-slate-400 font-bold mb-3">Organized by {{ organizer }}</p>
           <div class="flex items-center gap-3">
-            <span class="inline-flex px-3 py-1 bg-emerald-50 text-emerald-800 text-[10px] font-black border border-emerald-100 rounded-full uppercase tracking-wider">
+            <span class="inline-flex px-3 py-1 bg-indigo-50 text-indigo-800 text-[10px] font-black border border-indigo-100 rounded-full uppercase tracking-wider">
               $200 to goal
             </span>
-            <button class="bg-[#0f2e24] text-white text-[10px] font-black px-4 py-1.5 rounded-full uppercase tracking-wider cursor-pointer">
+            <button class="bg-[#312e81] text-white text-[10px] font-black px-4 py-1.5 rounded-full uppercase tracking-wider cursor-pointer">
               Donate now!
             </button>
           </div>
@@ -104,7 +104,7 @@ const handleCopyLink = () => {
       </div>
 
       <!-- Big Copy Link Button -->
-      <button @click="handleCopyLink" class="bg-[#0f2e24] hover:bg-[#153f31] text-white font-extrabold text-xs py-3.5 rounded-full flex items-center justify-center gap-2 cursor-pointer shadow-md">
+      <button @click="handleCopyLink" class="bg-[#312e81] hover:bg-[#1e1b4b] text-white font-extrabold text-xs py-3.5 rounded-full flex items-center justify-center gap-2 cursor-pointer shadow-md">
         <iconify-icon icon="ph:link-bold" class="text-sm"></iconify-icon>
         <span>Copy Link</span>
       </button>

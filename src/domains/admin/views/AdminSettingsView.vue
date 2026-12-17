@@ -137,10 +137,10 @@ onMounted(() => {
       <div class="max-w-7xl mx-auto flex items-center justify-between">
         <div class="flex items-center gap-3">
           <RouterLink to="/" class="flex items-center gap-1.5">
-            <iconify-icon icon="lucide:sunrise" class="text-[#02a95c] text-2xl"></iconify-icon>
-            <span class="text-xl font-black text-[#024731] tracking-tight">helpfund</span>
+            <iconify-icon icon="lucide:hand-heart" class="text-[#4f46e5] text-2xl"></iconify-icon>
+            <span class="text-xl font-black text-[#312e81] tracking-tight">helpfund</span>
           </RouterLink>
-          <span class="text-xs bg-emerald-100 text-[#024731] px-2 py-0.5 rounded font-extrabold tracking-wider uppercase">
+          <span class="text-xs bg-indigo-100 text-[#312e81] px-2 py-0.5 rounded font-extrabold tracking-wider uppercase">
             Admin Portal
           </span>
         </div>
@@ -170,7 +170,7 @@ onMounted(() => {
         </p>
       </div>
 
-      <div v-if="successMessage" class="mb-6 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-[#024731] text-sm font-semibold flex items-center justify-between">
+      <div v-if="successMessage" class="mb-6 p-4 rounded-xl bg-indigo-50 border border-indigo-200 text-[#312e81] text-sm font-semibold flex items-center justify-between">
         <span>{{ successMessage }}</span>
         <button @click="successMessage = ''" class="text-slate-400 hover:text-slate-700">✕</button>
       </div>
@@ -181,7 +181,7 @@ onMounted(() => {
       </div>
 
       <div v-if="isLoading" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-12 text-center">
-        <span class="h-8 w-8 border-3 border-[#024731] border-t-transparent rounded-full animate-spin inline-block mb-3"></span>
+        <span class="h-8 w-8 border-3 border-[#312e81] border-t-transparent rounded-full animate-spin inline-block mb-3"></span>
         <p class="text-sm font-bold text-slate-600">Loading donation settings...</p>
       </div>
 
@@ -283,7 +283,7 @@ onMounted(() => {
           <div class="p-6 border-b border-slate-100 flex items-start justify-between gap-4">
             <div class="flex items-start gap-3">
               <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
-                :class="hideAllDonations ? 'bg-amber-100 text-amber-700' : 'bg-emerald-100 text-[#024731]'">
+                :class="hideAllDonations ? 'bg-amber-100 text-amber-700' : 'bg-indigo-100 text-[#312e81]'">
                 <iconify-icon :icon="hideAllDonations ? 'ph:eye-slash-bold' : 'ph:eye-bold'" class="text-xl"></iconify-icon>
               </div>
               <div>
@@ -294,7 +294,7 @@ onMounted(() => {
               </div>
             </div>
             <span class="px-2.5 py-1 rounded-full text-xs font-bold shrink-0"
-              :class="savedHideAllDonations ? 'bg-amber-100 text-amber-800' : 'bg-emerald-100 text-emerald-800'">
+              :class="savedHideAllDonations ? 'bg-amber-100 text-amber-800' : 'bg-indigo-100 text-indigo-800'">
               {{ savedHideAllDonations ? 'Hidden' : 'Visible' }}
             </span>
           </div>
@@ -307,14 +307,14 @@ onMounted(() => {
             <div class="flex items-center gap-3 shrink-0">
               <button type="button" role="switch" :aria-checked="hideAllDonations"
                 @click="hideAllDonations = !hideAllDonations"
-                class="relative w-12 h-6 rounded-full transition-colors cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#024731]/30"
+                class="relative w-12 h-6 rounded-full transition-colors cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#312e81]/30"
                 :class="hideAllDonations ? 'bg-amber-500' : 'bg-slate-300'">
                 <span class="absolute top-0.5 left-0.5 w-5 h-5 rounded-full bg-white shadow transition-transform"
                   :class="hideAllDonations ? 'translate-x-6' : 'translate-x-0'"></span>
               </button>
               <button type="button" @click="saveHide"
                 :disabled="isSavingHide || hideAllDonations === savedHideAllDonations"
-                class="px-4 py-2 bg-[#024731] hover:bg-[#013424] text-white rounded-xl text-sm font-bold shadow-md cursor-pointer transition-all disabled:opacity-40 disabled:cursor-not-allowed">
+                class="px-4 py-2 bg-[#312e81] hover:bg-[#1e1b4b] text-white rounded-xl text-sm font-bold shadow-md cursor-pointer transition-all disabled:opacity-40 disabled:cursor-not-allowed">
                 {{ isSavingHide ? 'Saving...' : 'Save' }}
               </button>
             </div>

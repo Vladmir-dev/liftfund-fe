@@ -359,9 +359,9 @@ const getDonorName = (donation: any): string => {
     <div class="border-b border-slate-100 py-3 bg-slate-50/50">
       <div class="max-w-6xl mx-auto px-4 flex items-center justify-between text-xs font-semibold text-slate-500">
         <div class="flex items-center gap-1.5">
-          <RouterLink to="/" class="hover:text-[#024731] transition-colors">Home</RouterLink>
+          <RouterLink to="/" class="hover:text-[#312e81] transition-colors">Home</RouterLink>
           <span>/</span>
-          <RouterLink to="/donate/categories" class="hover:text-[#024731] transition-colors">Categories</RouterLink>
+          <RouterLink to="/donate/categories" class="hover:text-[#312e81] transition-colors">Categories</RouterLink>
           <span>/</span>
           <span class="text-slate-700">{{ campaign.category }}</span>
         </div>
@@ -375,7 +375,7 @@ const getDonorName = (donation: any): string => {
           </button>
 
           <div
-            class="text-[11px] text-[#024731] bg-[#edfce0] px-2.5 py-0.5 rounded-full border border-[#bbf770] font-black uppercase">
+            class="text-[11px] text-[#312e81] bg-[#e0e7ff] px-2.5 py-0.5 rounded-full border border-[#c7d2fe] font-black uppercase">
             Active Fundraiser
           </div>
         </div>
@@ -398,7 +398,7 @@ const getDonorName = (donation: any): string => {
             Number(campaign.targetAmount).toLocaleString() }} goal</span>
         </h3>
         <div class="w-full bg-slate-100 rounded-full h-2.5 mb-2 overflow-hidden">
-          <div class="bg-[#02a95c] h-full rounded-full transition-all duration-500"
+          <div class="bg-[#4f46e5] h-full rounded-full transition-all duration-500"
             :style="{ width: progressPercent + '%' }"></div>
         </div>
         <div class="flex justify-between items-center text-xs font-semibold text-slate-400 mt-1">
@@ -415,8 +415,8 @@ const getDonorName = (donation: any): string => {
           <!-- Media Container -->
           <div class="w-full rounded-2xl overflow-hidden bg-slate-100 border border-slate-100 shadow-sm relative">
             <img v-if="campaign.imageUrl" :src="campaign.imageUrl" class="w-full h-auto block" />
-            <div v-else class="w-full aspect-video bg-[#edfce0] flex items-center justify-center">
-              <iconify-icon icon="lucide:sunrise" class="text-[#02a95c] text-6xl"></iconify-icon>
+            <div v-else class="w-full aspect-video bg-[#e0e7ff] flex items-center justify-center">
+              <iconify-icon icon="lucide:hand-heart" class="text-[#4f46e5] text-6xl"></iconify-icon>
             </div>
             <span
               class="absolute bottom-4 left-4 bg-slate-900/60 backdrop-blur-sm px-3 py-1 rounded-full text-white text-[10px] uppercase font-bold tracking-wider">
@@ -428,7 +428,7 @@ const getDonorName = (donation: any): string => {
           <div class="flex flex-col gap-3 py-2 border-b border-slate-100">
             <div class="flex items-center gap-4">
               <div
-                class="w-10 h-10 rounded-full bg-[#edfce0] border border-[#bbf770] text-[#024731] flex items-center justify-center font-bold text-sm shrink-0">
+                class="w-10 h-10 rounded-full bg-[#e0e7ff] border border-[#c7d2fe] text-[#312e81] flex items-center justify-center font-bold text-sm shrink-0">
                 {{campaign.organizer.split(' ').map((n: string) => n[0]).join('') || 'O'}}
               </div>
               <div class="text-xs text-slate-600 font-medium">
@@ -444,7 +444,7 @@ const getDonorName = (donation: any): string => {
               <div class="flex flex-wrap gap-1.5">
                 <span v-for="tm in teamMembers" :key="tm.id || tm.userId"
                   class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-slate-50 border border-slate-200 text-slate-700 text-[11px] font-semibold">
-                  <iconify-icon icon="ph:user-bold" class="text-emerald-700 text-xs"></iconify-icon>
+                  <iconify-icon icon="ph:user-bold" class="text-indigo-700 text-xs"></iconify-icon>
                   <span>{{ tm.userName || tm.userEmail }}</span>
                   <span class="text-[9px] text-slate-400 font-bold capitalize">({{ tm.role || 'Co-organizer' }})</span>
                 </span>
@@ -453,27 +453,27 @@ const getDonorName = (donation: any): string => {
           </div>
 
           <!-- Donation Protected Tag -->
-          <div class="bg-[#edfce0]/60 border border-[#d8fc9e]/80 rounded-xl p-3.5 flex items-center gap-3">
-            <div class="text-[#024731] text-lg flex shrink-0">
+          <div class="bg-[#e0e7ff]/60 border border-[#a5b4fc]/80 rounded-xl p-3.5 flex items-center gap-3">
+            <div class="text-[#312e81] text-lg flex shrink-0">
               <iconify-icon icon="ph:shield-check-fill"></iconify-icon>
             </div>
             <span class="text-xs text-slate-700 font-medium leading-relaxed">
-              <strong>Donation protected:</strong> Your generosity is safe. We use the HelpFund Protection Guarantee
+              <strong>Donation protected:</strong> Your generosity is safe. We use the HelpFund Donor Promise
               with secure Mobile Money & Card gateway processing.
             </span>
           </div>
 
           <!-- Call to action card -->
           <div
-            class="bg-[#edfce0]/60 border border-[#bbf770]/60 rounded-2xl p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+            class="bg-[#e0e7ff]/60 border border-[#c7d2fe]/60 rounded-2xl p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div class="flex-1">
-              <h4 class="text-base font-bold text-[#024731] mb-1">Make an impact today</h4>
+              <h4 class="text-base font-bold text-[#312e81] mb-1">Make an impact today</h4>
               <p class="text-xs text-slate-600 leading-relaxed font-semibold">
                 Every contribution directly supports {{ campaign.organizer }}'s verified fundraising goal.
               </p>
             </div>
             <button @click="openDonate" :disabled="campaignStatus === 'paused' || campaignStatus === 'completed'"
-              class="bg-[#024731] hover:bg-[#013424] disabled:opacity-50 disabled:cursor-not-allowed text-white font-bold text-xs px-6 py-3 rounded-full transition-all shrink-0 cursor-pointer shadow-md">
+              class="bg-[#312e81] hover:bg-[#1e1b4b] disabled:opacity-50 disabled:cursor-not-allowed text-white font-bold text-xs px-6 py-3 rounded-full transition-all shrink-0 cursor-pointer shadow-md">
               {{ campaignStatus === 'paused' ? 'Donations Paused' : campaignStatus === 'completed' ? 'Goal Reached' : 'Donate Now' }}
             </button>
           </div>
@@ -487,7 +487,7 @@ const getDonorName = (donation: any): string => {
           <!-- Campaign Media Gallery -->
           <div v-if="galleryImages.length > 0" class="py-4 border-t border-slate-100 flex flex-col gap-3">
             <div class="flex items-center gap-2 text-slate-900 font-black text-sm">
-              <iconify-icon icon="ph:images-bold" class="text-base text-[#024731]"></iconify-icon>
+              <iconify-icon icon="ph:images-bold" class="text-base text-[#312e81]"></iconify-icon>
               <span>Campaign Photos ({{ galleryImages.length }})</span>
             </div>
             <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
@@ -511,7 +511,7 @@ const getDonorName = (donation: any): string => {
             </p>
             <div class="flex items-center gap-3.5">
               <button @click="handleShare('copy')" title="Copy Link"
-                class="w-10 h-10 rounded-full border border-slate-200 hover:border-[#024731] hover:bg-slate-50 flex items-center justify-center transition-all text-slate-600 text-lg cursor-pointer">
+                class="w-10 h-10 rounded-full border border-slate-200 hover:border-[#312e81] hover:bg-slate-50 flex items-center justify-center transition-all text-slate-600 text-lg cursor-pointer">
                 <iconify-icon icon="ph:link-bold"></iconify-icon>
               </button>
               <button @click="handleShare('facebook')" title="Share to Facebook"
@@ -519,7 +519,7 @@ const getDonorName = (donation: any): string => {
                 <iconify-icon icon="ph:facebook-logo-fill"></iconify-icon>
               </button>
               <button @click="handleShare('whatsapp')" title="Share on WhatsApp"
-                class="w-10 h-10 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white flex items-center justify-center transition-all text-lg shadow-sm cursor-pointer">
+                class="w-10 h-10 rounded-full bg-indigo-500 hover:bg-indigo-600 text-white flex items-center justify-center transition-all text-lg shadow-sm cursor-pointer">
                 <iconify-icon icon="ph:whatsapp-logo-fill"></iconify-icon>
               </button>
               <button @click="handleShare('twitter')" title="Share to X"
@@ -543,11 +543,11 @@ const getDonorName = (donation: any): string => {
             <!-- <div class="bg-slate-50 border border-slate-200/80 rounded-2xl p-4">
               <div v-if="commentError" class="text-rose-600 text-xs font-semibold mb-2">{{ commentError }}</div>
               <textarea v-model="newComment" rows="2" placeholder="Leave an encouraging message..."
-                class="w-full bg-white rounded-xl border border-slate-200 p-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#024731] resize-none"
+                class="w-full bg-white rounded-xl border border-slate-200 p-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#312e81] resize-none"
                 :disabled="isSubmittingComment"></textarea>
               <div class="flex justify-end mt-2">
                 <button @click="handlePostComment" :disabled="isSubmittingComment || !newComment.trim()"
-                  class="bg-[#024731] hover:bg-[#013424] text-white text-xs font-bold px-5 py-2 rounded-full disabled:opacity-40 transition-all cursor-pointer shadow-sm">
+                  class="bg-[#312e81] hover:bg-[#1e1b4b] text-white text-xs font-bold px-5 py-2 rounded-full disabled:opacity-40 transition-all cursor-pointer shadow-sm">
                   {{ isSubmittingComment ? 'Posting...' : 'Post Message' }}
                 </button>
               </div>
@@ -558,7 +558,7 @@ const getDonorName = (donation: any): string => {
               <div v-for="c in comments" :key="c.id"
                 class="bg-white border border-slate-100 rounded-2xl p-4 shadow-xs flex items-start gap-4 group">
                 <div
-                  class="w-9 h-9 rounded-full bg-[#edfce0] text-[#024731] flex items-center justify-center font-bold text-xs shrink-0">
+                  class="w-9 h-9 rounded-full bg-[#e0e7ff] text-[#312e81] flex items-center justify-center font-bold text-xs shrink-0">
                   {{ (c.userName || c.name || c.authorName || 'S').charAt(0).toUpperCase() }}
                 </div>
                 <div class="flex-1 text-xs">
@@ -567,7 +567,7 @@ const getDonorName = (donation: any): string => {
                       <span class="font-bold text-slate-800">{{ c.userName || c.name || c.authorName || 'Supporter'
                       }}</span>
                       <span v-if="isMyComment(c)"
-                        class="text-[10px] px-2 py-0.5 bg-emerald-50 text-emerald-700 font-bold rounded-full">You</span>
+                        class="text-[10px] px-2 py-0.5 bg-indigo-50 text-indigo-700 font-bold rounded-full">You</span>
                     </div>
                     <div class="flex items-center gap-2">
                       <span class="text-slate-400">{{ c.createdAt ? new Date(c.createdAt).toLocaleDateString() :
@@ -598,7 +598,7 @@ const getDonorName = (donation: any): string => {
                 class="bg-slate-50/70 border border-slate-200/60 rounded-xl p-3 flex items-center justify-between">
                 <div class="flex items-center gap-2.5">
                   <div
-                    class="w-8 h-8 rounded-full bg-emerald-100 text-[#024731] flex items-center justify-center font-bold text-xs">
+                    class="w-8 h-8 rounded-full bg-indigo-100 text-[#312e81] flex items-center justify-center font-bold text-xs">
                     <iconify-icon icon="fa6-solid:heart"></iconify-icon>
                   </div>
                   <div>
@@ -612,7 +612,7 @@ const getDonorName = (donation: any): string => {
                     class="text-[9px] font-bold uppercase tracking-wide bg-amber-100 text-amber-700 px-1.5 py-0.5 rounded-full">
                     Pending
                   </span>
-                  <span class="text-xs font-extrabold text-[#024731]">
+                  <span class="text-xs font-extrabold text-[#312e81]">
                     {{ (d.currency && d.currency !== 'UGX' ? d.currency : 'USD') }} {{ Number(d.amount).toLocaleString() }}
                   </span>
                 </div>
@@ -637,7 +637,7 @@ const getDonorName = (donation: any): string => {
 
             <!-- Progress Bar -->
             <div class="w-full bg-slate-100 rounded-full h-2.5 mb-2 overflow-hidden">
-              <div class="bg-[#02a95c] h-full rounded-full transition-all duration-500"
+              <div class="bg-[#4f46e5] h-full rounded-full transition-all duration-500"
                 :style="{ width: progressPercent + '%' }"></div>
             </div>
 
@@ -664,7 +664,7 @@ const getDonorName = (donation: any): string => {
           <!-- Action Buttons -->
           <div class="flex flex-col gap-3">
             <button @click="openDonate" :disabled="campaignStatus === 'paused' || campaignStatus === 'completed'"
-              class="w-full bg-[#024731] hover:bg-[#013424] disabled:opacity-50 disabled:cursor-not-allowed text-white font-bold text-sm py-3.5 rounded-2xl shadow-md transition-all hover:scale-[1.01] active:scale-[0.99] flex items-center justify-center gap-2 cursor-pointer">
+              class="w-full bg-[#312e81] hover:bg-[#1e1b4b] disabled:opacity-50 disabled:cursor-not-allowed text-white font-bold text-sm py-3.5 rounded-2xl shadow-md transition-all hover:scale-[1.01] active:scale-[0.99] flex items-center justify-center gap-2 cursor-pointer">
               <iconify-icon
                 :icon="campaignStatus === 'paused' ? 'ph:pause-circle-fill' : campaignStatus === 'completed' ? 'ph:flag-checkered-fill' : 'ph:heart-fill'"
                 class="text-lg"></iconify-icon>
@@ -686,11 +686,11 @@ const getDonorName = (donation: any): string => {
 
           <!-- Guarantee note -->
           <div class="mt-6 border-t border-slate-100 pt-5 flex gap-3 text-left">
-            <iconify-icon icon="ph:shield-check-bold" class="text-[#024731] text-xl shrink-0 mt-0.5"></iconify-icon>
+            <iconify-icon icon="ph:shield-check-bold" class="text-[#312e81] text-xl shrink-0 mt-0.5"></iconify-icon>
             <div class="text-[11px] leading-relaxed text-slate-500">
-              <p class="font-bold text-slate-800 mb-0.5">HelpFund Protection Guarantee</p>
+              <p class="font-bold text-slate-800 mb-0.5">HelpFund Donor Promise</p>
               <p>We guarantee your donation will be handled securely through verified payment rails. <a href="#"
-                  class="text-[#024731] underline font-bold">Learn more</a>.</p>
+                  class="text-[#312e81] underline font-bold">Learn more</a>.</p>
             </div>
           </div>
 
@@ -702,11 +702,11 @@ const getDonorName = (donation: any): string => {
     <!-- Success toast -->
     <div v-if="showToast"
       class="fixed bottom-6 right-6 bg-slate-900 text-white text-xs font-bold px-4 py-3 rounded-xl shadow-lg flex items-center gap-2 z-50 animate-bounce">
-      <iconify-icon icon="ph:check-circle-bold" class="text-[#02a95c] text-base"></iconify-icon>
+      <iconify-icon icon="ph:check-circle-bold" class="text-[#4f46e5] text-base"></iconify-icon>
       <span>{{ toastMessage }}</span>
     </div>
 
-    <!-- GoFundMe-style Donation Modal -->
+    <!-- Donation Modal -->
     <MakeADonation :open="showDonateModal" :target="donationTarget"
       @update:open="showDonateModal = $event" @completed="handleDonationCompleted" />
 
@@ -756,7 +756,7 @@ const getDonorName = (donation: any): string => {
   </div>
 
   <div v-else-if="isLoading" class="min-h-screen bg-white flex flex-col items-center justify-center p-8">
-    <span class="h-8 w-8 border-3 border-[#024731] border-t-transparent rounded-full animate-spin mb-3"></span>
+    <span class="h-8 w-8 border-3 border-[#312e81] border-t-transparent rounded-full animate-spin mb-3"></span>
     <p class="text-sm font-bold text-slate-600">Loading campaign details...</p>
   </div>
 
@@ -766,7 +766,7 @@ const getDonorName = (donation: any): string => {
     <p class="text-slate-500 text-xs mb-6 max-w-sm">The campaign you are looking for does not exist or may have been
       archived.</p>
     <RouterLink to="/"
-      class="px-6 py-2.5 bg-[#024731] text-white font-bold text-xs rounded-full shadow hover:bg-[#013424] transition-all">
+      class="px-6 py-2.5 bg-[#312e81] text-white font-bold text-xs rounded-full shadow hover:bg-[#1e1b4b] transition-all">
       Return Home
     </RouterLink>
   </div>

@@ -45,7 +45,7 @@ const getCategoryName = (cat: string | CategoryItem) => {
         <div class="sm:col-span-8 flex flex-col">
           <label class="text-[10px] text-slate-400 font-bold uppercase tracking-wider mb-1">Country</label>
           <div class="relative">
-            <select v-model="localCountry" class="w-full bg-white px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#024731] focus:border-transparent text-sm appearance-none cursor-pointer pr-10 font-medium">
+            <select v-model="localCountry" class="w-full bg-white px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#312e81] focus:border-transparent text-sm appearance-none cursor-pointer pr-10 font-medium">
               <option>Uganda</option>
               <option>Kenya</option>
               <option>Tanzania</option>
@@ -60,7 +60,7 @@ const getCategoryName = (cat: string | CategoryItem) => {
 
         <div class="sm:col-span-4 flex flex-col">
           <label class="text-[10px] text-slate-400 font-bold uppercase tracking-wider mb-1">City / District</label>
-          <input type="text" v-model="localZipCode" placeholder="e.g. Kampala" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#024731] focus:border-transparent text-sm font-semibold" />
+          <input type="text" v-model="localZipCode" placeholder="e.g. Kampala" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#312e81] focus:border-transparent text-sm font-semibold" />
         </div>
       </div>
     </div>
@@ -75,7 +75,7 @@ const getCategoryName = (cat: string | CategoryItem) => {
           :key="getCategoryName(cat)" 
           @click="emit('selectCategory', getCategoryName(cat))" 
           class="px-4 py-2 border rounded-full text-xs font-bold transition-all cursor-pointer" 
-          :class="selectedCategory === getCategoryName(cat) ? 'bg-[#024731] border-[#024731] text-white shadow-md shadow-emerald-950/15' : 'bg-white border-slate-200 hover:border-[#024731] text-slate-700 hover:bg-[#edfce0]/50'"
+          :class="selectedCategory === getCategoryName(cat) ? 'bg-[#312e81] border-[#312e81] text-white shadow-md shadow-indigo-950/15' : 'bg-white border-slate-200 hover:border-[#312e81] text-slate-700 hover:bg-[#e0e7ff]/50'"
         >
           {{ getCategoryName(cat) }}
         </button>

@@ -98,13 +98,13 @@ const getPlatformLabel = (p: string) => {
   <div class="flex flex-col gap-6 text-slate-800 animate-fade-in text-left">
     
     <!-- Today Top Goal Container -->
-    <div class="bg-gradient-to-br from-emerald-500/20 via-emerald-400/10 to-transparent border border-emerald-100 rounded-3xl p-6 relative text-center shadow-sm overflow-hidden flex flex-col items-center">
+    <div class="bg-gradient-to-br from-indigo-500/20 via-indigo-400/10 to-transparent border border-indigo-100 rounded-3xl p-6 relative text-center shadow-sm overflow-hidden flex flex-col items-center">
       
       <!-- Circle Progress Container -->
       <div class="relative w-24 h-24 flex items-center justify-center shrink-0 mb-3">
         <svg class="w-full h-full transform -rotate-90" viewBox="0 0 40 40">
           <circle cx="20" cy="20" r="18" fill="transparent" stroke="#e2e8f0" stroke-width="2.5" />
-          <circle cx="20" cy="20" r="18" fill="transparent" stroke="#02a95c" stroke-width="2.5" 
+          <circle cx="20" cy="20" r="18" fill="transparent" stroke="#4f46e5" stroke-width="2.5" 
                   :stroke-dasharray="strokeCircumference" 
                   :stroke-dashoffset="strokeDashoffset" 
                   stroke-linecap="round" />
@@ -139,7 +139,7 @@ const getPlatformLabel = (p: string) => {
     <div class="bg-white border border-slate-150 rounded-3xl p-5 sm:p-6 shadow-xs flex flex-col gap-5">
       <div class="flex items-center justify-between border-b border-slate-100 pb-3.5">
         <div class="flex items-center gap-2.5">
-          <div class="w-8 h-8 rounded-full bg-emerald-50 text-[#024731] flex items-center justify-center text-base">
+          <div class="w-8 h-8 rounded-full bg-indigo-50 text-[#312e81] flex items-center justify-center text-base">
             <iconify-icon icon="ph:chart-line-up-bold"></iconify-icon>
           </div>
           <div>
@@ -147,7 +147,7 @@ const getPlatformLabel = (p: string) => {
             <p class="text-[11px] text-slate-400 font-medium">Real-time breakdown of social shares and audience interest</p>
           </div>
         </div>
-        <span class="text-[10px] font-black uppercase px-2.5 py-1 bg-emerald-50 text-emerald-800 rounded-full border border-emerald-100">
+        <span class="text-[10px] font-black uppercase px-2.5 py-1 bg-indigo-50 text-indigo-800 rounded-full border border-indigo-100">
           Live Insights
         </span>
       </div>
@@ -198,7 +198,7 @@ const getPlatformLabel = (p: string) => {
             <!-- Channel Progress bar -->
             <div class="flex-1 bg-slate-100 rounded-full h-2 overflow-hidden mx-2">
               <div
-                class="bg-[#02a95c] h-full rounded-full transition-all duration-500"
+                class="bg-[#4f46e5] h-full rounded-full transition-all duration-500"
                 :style="{ width: `${Math.min(100, Math.round((s.shareCount / (liveShareCount || 1)) * 100))}%` }">
               </div>
             </div>
@@ -218,7 +218,7 @@ const getPlatformLabel = (p: string) => {
     <div>
       <div class="flex items-center gap-2 mb-4">
         <h3 class="text-lg font-black text-slate-900 tracking-tight">{{ organizer.split(' ')[0] }}'s action plan</h3>
-        <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-[10px] font-bold border border-emerald-100 uppercase tracking-wider">
+        <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700 text-[10px] font-bold border border-indigo-100 uppercase tracking-wider">
           <iconify-icon icon="ph:check-bold"></iconify-icon>
           Active
         </span>
@@ -228,7 +228,7 @@ const getPlatformLabel = (p: string) => {
         <!-- Checklist Item 1: Share -->
         <div @click="emit('share')" class="bg-white border border-slate-100 rounded-2xl p-4 flex items-center justify-between hover:shadow-md transition-all cursor-pointer group">
           <div class="flex items-center gap-4">
-            <div class="w-7 h-7 rounded-full bg-emerald-50 text-[#024731] flex items-center justify-center shrink-0 text-xs font-bold">
+            <div class="w-7 h-7 rounded-full bg-indigo-50 text-[#312e81] flex items-center justify-center shrink-0 text-xs font-bold">
               <iconify-icon icon="ph:share-network-bold"></iconify-icon>
             </div>
             <div>
@@ -247,7 +247,7 @@ const getPlatformLabel = (p: string) => {
             </div>
             <div>
               <span class="text-xs font-bold text-slate-800 leading-snug block">Keep donors updated on your progress</span>
-              <span class="inline-flex items-center px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 text-[9px] font-black uppercase tracking-wider border border-emerald-100/50 mt-1">
+              <span class="inline-flex items-center px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 text-[9px] font-black uppercase tracking-wider border border-indigo-100/50 mt-1">
                 ⚡ Boosts recurring donations
               </span>
             </div>

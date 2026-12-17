@@ -22,10 +22,10 @@ Notify.init({
   clickToClose: true,
   pauseOnHover: true,
   success: {
-    background: '#024731',
+    background: '#312e81',
     textColor: '#ffffff',
     childClassName: 'notiflix-notify-success',
-    notiflixIconColor: '#bbf770',
+    notiflixIconColor: '#c7d2fe',
   },
   failure: {
     background: '#991b1b',

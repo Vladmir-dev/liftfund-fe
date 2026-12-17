@@ -15,8 +15,8 @@ export function redirectToGateway(paymentLink: string, delayMs = 1400) {
       'position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:1.5rem;background:rgba(2,32,22,0.7);backdrop-filter:blur(6px);'
     overlayEl.innerHTML = `
       <div style="width:100%;max-width:26rem;background:#ffffff;border-radius:1.5rem;padding:2rem;text-align:center;box-shadow:0 25px 50px -12px rgba(0,0,0,0.4);font-family:inherit;">
-        <div style="margin:0 auto 1.25rem;width:3.5rem;height:3.5rem;border-radius:9999px;border:3px solid #024731;border-top-color:transparent;animation:gatewaySpin 0.8s linear infinite;"></div>
-        <h2 style="margin:0 0 0.5rem;font-size:1.25rem;font-weight:800;color:#024731;">Preparing Secure Checkout</h2>
+        <div style="margin:0 auto 1.25rem;width:3.5rem;height:3.5rem;border-radius:9999px;border:3px solid #312e81;border-top-color:transparent;animation:gatewaySpin 0.8s linear infinite;"></div>
+        <h2 style="margin:0 0 0.5rem;font-size:1.25rem;font-weight:800;color:#312e81;">Preparing Secure Checkout</h2>
         <p style="margin:0 0 1rem;font-size:0.85rem;color:#475569;line-height:1.55;">
           You are being redirected to the secure card payment gateway.<br/>
           Please complete your payment within <strong>5 minutes</strong>.

@@ -65,7 +65,7 @@ const goToLanding = () => {
     <div class="absolute inset-0 z-0 pointer-events-none opacity-40">
       <div class="absolute w-[450px] h-[350px] bg-white rounded-3xl border border-slate-200/50 shadow-sm top-1/4 -left-36 rotate-12"></div>
       <div class="absolute w-[400px] h-[300px] bg-white rounded-3xl border border-slate-200/50 shadow-sm bottom-1/4 -right-28 -rotate-12"></div>
-      <div class="absolute w-[320px] h-[320px] bg-[#edfce0] rounded-full blur-3xl top-12 right-12"></div>
+      <div class="absolute w-[320px] h-[320px] bg-[#e0e7ff] rounded-full blur-3xl top-12 right-12"></div>
     </div>
 
     <!-- Sign Up Card -->
@@ -78,26 +78,26 @@ const goToLanding = () => {
 
       <!-- Logo inside card -->
       <div class="flex items-center justify-center gap-1.5 mb-6">
-        <iconify-icon icon="lucide:sunrise" class="text-[#02a95c] text-2xl"></iconify-icon>
-        <span class="text-2xl font-black text-[#024731] tracking-tight">helpfund</span>
+        <iconify-icon icon="lucide:hand-heart" class="text-[#4f46e5] text-2xl"></iconify-icon>
+        <span class="text-2xl font-black text-[#312e81] tracking-tight">helpfund</span>
       </div>
 
       <!-- Success Screen -->
       <div v-if="successSubmitted" class="py-8 flex flex-col items-center justify-center text-center">
-        <div class="w-16 h-16 rounded-full bg-[#edfce0] border border-[#bbf770] flex items-center justify-center text-2xl mb-4 shadow-sm">
-          <iconify-icon icon="fa6-solid:circle-check" class="text-3xl text-[#02a95c]"></iconify-icon>
+        <div class="w-16 h-16 rounded-full bg-[#e0e7ff] border border-[#c7d2fe] flex items-center justify-center text-2xl mb-4 shadow-sm">
+          <iconify-icon icon="fa6-solid:circle-check" class="text-3xl text-[#4f46e5]"></iconify-icon>
         </div>
         <h3 class="text-2xl font-black text-slate-900 mb-2">Check Your Email!</h3>
         <p class="text-sm text-slate-600 mb-4 max-w-sm">
           We've sent a verification link to <strong class="text-slate-900">{{ email }}</strong>.
         </p>
-        <div class="p-4 bg-emerald-50/70 border border-emerald-100 rounded-xl text-xs text-slate-600 text-left mb-6 leading-relaxed">
-          <p class="font-bold text-[#024731] mb-1">Next Step:</p>
+        <div class="p-4 bg-indigo-50/70 border border-indigo-100 rounded-xl text-xs text-slate-600 text-left mb-6 leading-relaxed">
+          <p class="font-bold text-[#312e81] mb-1">Next Step:</p>
           Click the link in your email within 24 hours to create your password and activate your account.
         </div>
         <RouterLink 
           to="/login" 
-          class="w-full bg-[#024731] hover:bg-[#013424] text-white font-bold py-3.5 rounded-xl transition-all shadow-md text-center block"
+          class="w-full bg-[#312e81] hover:bg-[#1e1b4b] text-white font-bold py-3.5 rounded-xl transition-all shadow-md text-center block"
         >
           Go to Sign In
         </RouterLink>
@@ -115,7 +115,7 @@ const goToLanding = () => {
           <button 
             type="button" 
             @click="accountType = 'CLIENT'" 
-            :class="accountType === 'CLIENT' ? 'bg-white text-[#024731] shadow-sm' : 'text-slate-500 hover:text-slate-800'"
+            :class="accountType === 'CLIENT' ? 'bg-white text-[#312e81] shadow-sm' : 'text-slate-500 hover:text-slate-800'"
             class="py-2 rounded-lg transition-all text-center cursor-pointer"
           >
             Individual
@@ -123,7 +123,7 @@ const goToLanding = () => {
           <button 
             type="button" 
             @click="accountType = 'ORGANIZATION'" 
-            :class="accountType === 'ORGANIZATION' ? 'bg-white text-[#024731] shadow-sm' : 'text-slate-500 hover:text-slate-800'"
+            :class="accountType === 'ORGANIZATION' ? 'bg-white text-[#312e81] shadow-sm' : 'text-slate-500 hover:text-slate-800'"
             class="py-2 rounded-lg transition-all text-center cursor-pointer"
           >
             Organization / NGO
@@ -146,7 +146,7 @@ const goToLanding = () => {
                 v-model="firstName" 
                 required 
                 placeholder="e.g. Grace" 
-                class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#024731] text-sm" 
+                class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#312e81] text-sm" 
                 :disabled="isLoading" 
               />
             </div>
@@ -157,7 +157,7 @@ const goToLanding = () => {
                 v-model="lastName" 
                 required 
                 placeholder="e.g. Nakato" 
-                class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#024731] text-sm" 
+                class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#312e81] text-sm" 
                 :disabled="isLoading" 
               />
             </div>
@@ -172,7 +172,7 @@ const goToLanding = () => {
                 v-model="email" 
                 required 
                 placeholder="grace@example.com" 
-                class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#024731] text-sm" 
+                class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#312e81] text-sm" 
                 :disabled="isLoading" 
               />
             </div>
@@ -183,7 +183,7 @@ const goToLanding = () => {
                 v-model="phone" 
                 required 
                 placeholder="+256700000000" 
-                class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#024731] text-sm" 
+                class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#312e81] text-sm" 
                 :disabled="isLoading" 
               />
             </div>
@@ -196,14 +196,14 @@ const goToLanding = () => {
               type="text" 
               v-model="address" 
               placeholder="e.g. Kampala, Uganda" 
-              class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#024731] text-sm" 
+              class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#312e81] text-sm" 
               :disabled="isLoading" 
             />
           </div>
 
           <!-- Organization Extra Fields -->
           <div v-if="accountType === 'ORGANIZATION'" class="p-4 bg-slate-50 border border-slate-200/80 rounded-xl space-y-3">
-            <h4 class="text-xs font-extrabold text-[#024731] uppercase tracking-wider">Organization Details</h4>
+            <h4 class="text-xs font-extrabold text-[#312e81] uppercase tracking-wider">Organization Details</h4>
             
             <div>
               <label class="block text-xs font-bold text-slate-700 mb-1">Registration / Certificate Number</label>
@@ -211,7 +211,7 @@ const goToLanding = () => {
                 type="text" 
                 v-model="registrationNumber" 
                 placeholder="e.g. REG-2024-XXXX" 
-                class="w-full px-4 py-2 bg-white rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#024731] text-sm" 
+                class="w-full px-4 py-2 bg-white rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#312e81] text-sm" 
                 :disabled="isLoading" 
               />
             </div>
@@ -223,7 +223,7 @@ const goToLanding = () => {
                   type="text" 
                   v-model="contactPersonName" 
                   placeholder="Primary contact" 
-                  class="w-full px-4 py-2 bg-white rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#024731] text-sm" 
+                  class="w-full px-4 py-2 bg-white rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#312e81] text-sm" 
                   :disabled="isLoading" 
                 />
               </div>
@@ -233,7 +233,7 @@ const goToLanding = () => {
                   type="tel" 
                   v-model="contactPersonPhone" 
                   placeholder="+256..." 
-                  class="w-full px-4 py-2 bg-white rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#024731] text-sm" 
+                  class="w-full px-4 py-2 bg-white rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#312e81] text-sm" 
                   :disabled="isLoading" 
                 />
               </div>
@@ -245,7 +245,7 @@ const goToLanding = () => {
                 type="email" 
                 v-model="contactPersonEmail" 
                 placeholder="contact@org.org" 
-                class="w-full px-4 py-2 bg-white rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#024731] text-sm" 
+                class="w-full px-4 py-2 bg-white rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#312e81] text-sm" 
                 :disabled="isLoading" 
               />
             </div>
@@ -254,7 +254,7 @@ const goToLanding = () => {
           <button 
             type="submit" 
             :disabled="isLoading" 
-            class="w-full bg-[#024731] hover:bg-[#013424] text-white font-bold py-3.5 rounded-xl transition-all shadow-md shadow-emerald-950/15 hover:shadow-lg disabled:opacity-50 text-center flex items-center justify-center gap-2 cursor-pointer mt-2"
+            class="w-full bg-[#312e81] hover:bg-[#1e1b4b] text-white font-bold py-3.5 rounded-xl transition-all shadow-md shadow-indigo-950/15 hover:shadow-lg disabled:opacity-50 text-center flex items-center justify-center gap-2 cursor-pointer mt-2"
           >
             <span v-if="isLoading" class="h-4 w-4 border-2 border-white border-t-transparent rounded-full animate-spin"></span>
             <span>{{ isLoading ? 'Creating account...' : 'Create Account' }}</span>
@@ -263,7 +263,7 @@ const goToLanding = () => {
 
         <p class="text-xs text-slate-400 font-medium mt-6 text-center">
           Already have an account? 
-          <RouterLink to="/login" class="text-[#024731] hover:underline font-bold">Sign in here</RouterLink>
+          <RouterLink to="/login" class="text-[#312e81] hover:underline font-bold">Sign in here</RouterLink>
         </p>
       </div>
 

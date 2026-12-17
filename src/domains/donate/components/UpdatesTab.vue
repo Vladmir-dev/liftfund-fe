@@ -119,7 +119,7 @@ const handlePostUpdate = async () => {
           news.</p>
       </div>
       <button v-if="!showAddUpdateInput" @click="showAddUpdateInput = true"
-        class="bg-[#024731] hover:bg-[#013424] text-white font-extrabold text-xs px-5 py-2.5 rounded-full transition-all shadow-sm cursor-pointer">
+        class="bg-[#312e81] hover:bg-[#1e1b4b] text-white font-extrabold text-xs px-5 py-2.5 rounded-full transition-all shadow-sm cursor-pointer">
         + Add Update
       </button>
     </div>
@@ -127,12 +127,12 @@ const handlePostUpdate = async () => {
     <!-- Add update card -->
     <div class="rounded-3xl bg-slate-100/60 border border-slate-200/50 p-6 flex flex-col gap-4">
       <div v-if="!showAddUpdateInput">
-        <span class="text-[#024731] font-black block text-sm mb-1">Send fundraiser updates to your supporters.</span>
+        <span class="text-[#312e81] font-black block text-sm mb-1">Send fundraiser updates to your supporters.</span>
         <p class="text-xs text-slate-500 font-semibold leading-relaxed mb-3">
           Successful fundraisers send updates to share milestones, say thanks, and keep donation momentum high.
         </p>
         <button @click="showAddUpdateInput = true"
-          class="inline-flex items-center gap-1.5 bg-[#024731] hover:bg-[#013424] text-white font-extrabold text-xs px-5 py-2.5 rounded-full transition-all shadow-sm cursor-pointer">
+          class="inline-flex items-center gap-1.5 bg-[#312e81] hover:bg-[#1e1b4b] text-white font-extrabold text-xs px-5 py-2.5 rounded-full transition-all shadow-sm cursor-pointer">
           <span class="text-sm font-bold">+</span>
           <span>Write an update</span>
         </button>
@@ -146,11 +146,11 @@ const handlePostUpdate = async () => {
         </div>
 
         <input type="text" v-model="updateTitle" placeholder="Update title (e.g. We reached our first milestone!)"
-          class="w-full p-3 bg-white border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#024731] rounded-xl text-xs font-bold" />
+          class="w-full p-3 bg-white border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#312e81] rounded-xl text-xs font-bold" />
 
         <textarea v-model="updateText" rows="4"
           placeholder="Share your progress, express gratitude, or announce the next steps..."
-          class="w-full p-3 bg-white border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#024731] rounded-xl text-xs font-medium resize-none"></textarea>
+          class="w-full p-3 bg-white border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#312e81] rounded-xl text-xs font-medium resize-none"></textarea>
 
         <div class="flex justify-end gap-2.5">
           <button type="button" @click="showAddUpdateInput = false"
@@ -158,7 +158,7 @@ const handlePostUpdate = async () => {
             Cancel
           </button>
           <button type="button" @click="handlePostUpdate" :disabled="!updateText.trim() || isSubmitting"
-            class="px-5 py-2 bg-[#024731] hover:bg-[#013424] disabled:opacity-50 text-white font-bold text-xs rounded-xl cursor-pointer shadow-sm flex items-center gap-1.5">
+            class="px-5 py-2 bg-[#312e81] hover:bg-[#1e1b4b] disabled:opacity-50 text-white font-bold text-xs rounded-xl cursor-pointer shadow-sm flex items-center gap-1.5">
             <span v-if="isSubmitting"
               class="h-3.5 w-3.5 border-2 border-white border-t-transparent rounded-full animate-spin"></span>
             <span>Post Update</span>
@@ -174,7 +174,7 @@ const handlePostUpdate = async () => {
 
       <div v-if="isLoading" class="p-8 text-center bg-white rounded-2xl border border-slate-100">
         <span
-          class="h-6 w-6 border-2 border-[#024731] border-t-transparent rounded-full animate-spin inline-block mb-2"></span>
+          class="h-6 w-6 border-2 border-[#312e81] border-t-transparent rounded-full animate-spin inline-block mb-2"></span>
         <p class="text-xs font-bold text-slate-500">Loading updates...</p>
       </div>
 

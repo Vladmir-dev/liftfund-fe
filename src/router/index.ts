@@ -106,4 +106,12 @@ const router = createRouter({
   ],
 })
 
+// Prevent logged-out users from reaching the campaign creation flow.
+router.beforeEach((to) => {
+  const isLoggedIn = !!localStorage.getItem('helpfund_accessToken')
+  if (to.name === 'start-fundraiser' && !isLoggedIn) {
+    return { name: 'login', query: { redirect: to.fullPath } }
+  }
+})
+
 export default router

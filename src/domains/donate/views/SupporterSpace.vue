@@ -109,13 +109,13 @@ const closeStoryModal = () => {
     <NavHeader ref="navHeaderRef" />
 
     <!-- Hero Header (Green curved layout matching Screenshot 3) -->
-    <header class="bg-[#dcfce7]/60 py-16 px-4 relative overflow-hidden">
+    <header class="bg-[#e0e7ff]/60 py-16 px-4 relative overflow-hidden">
       <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-center relative z-10">
         <div>
-          <nav class="text-xs font-semibold text-emerald-800/80 mb-4 flex items-center gap-1.5">
-            <RouterLink to="/" class="hover:text-emerald-950">Home</RouterLink>
+          <nav class="text-xs font-semibold text-indigo-800/80 mb-4 flex items-center gap-1.5">
+            <RouterLink to="/" class="hover:text-indigo-950">Home</RouterLink>
             <span>/</span>
-            <span class="text-emerald-950 font-bold">Supporter Space</span>
+            <span class="text-indigo-950 font-bold">Supporter Space</span>
           </nav>
           <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-slate-900 leading-tight mb-4">
             Supporter Space
@@ -139,13 +139,13 @@ const closeStoryModal = () => {
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         <div v-for="art in popularArticles" :key="art.num" class="bg-white rounded-2xl border border-slate-100 p-6 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
           <div>
-            <div class="w-8 h-8 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-100 flex items-center justify-center font-bold text-sm mb-4">
+            <div class="w-8 h-8 rounded-full bg-indigo-50 text-indigo-800 border border-indigo-100 flex items-center justify-center font-bold text-sm mb-4">
               {{ art.num }}
             </div>
             <h3 class="font-extrabold text-slate-900 text-sm mb-2 leading-snug">{{ art.title }}</h3>
             <p class="text-slate-500 text-[11px] leading-relaxed mb-4">{{ art.description }}</p>
           </div>
-          <button @click="openStory(art.title, art.description)" class="text-xs font-bold text-emerald-700 hover:text-emerald-950 flex items-center gap-1 mt-2 cursor-pointer">
+          <button @click="openStory(art.title, art.description)" class="text-xs font-bold text-indigo-700 hover:text-indigo-950 flex items-center gap-1 mt-2 cursor-pointer">
             <span>Read article</span>
             <span>→</span>
           </button>
@@ -172,14 +172,14 @@ const closeStoryModal = () => {
               <img :src="art.imageUrl" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" :alt="art.title" />
             </div>
             <div class="p-5">
-              <span class="text-[9px] font-extrabold uppercase bg-emerald-50 text-emerald-700 border border-emerald-100/50 px-2 py-0.5 rounded-full inline-block mb-3">{{ art.category }}</span>
-              <h3 class="font-extrabold text-slate-900 text-sm leading-snug mb-2 group-hover:text-emerald-700 transition-colors">{{ art.title }}</h3>
+              <span class="text-[9px] font-extrabold uppercase bg-indigo-50 text-indigo-700 border border-indigo-100/50 px-2 py-0.5 rounded-full inline-block mb-3">{{ art.category }}</span>
+              <h3 class="font-extrabold text-slate-900 text-sm leading-snug mb-2 group-hover:text-indigo-700 transition-colors">{{ art.title }}</h3>
               <p class="text-slate-500 text-[11px] leading-relaxed line-clamp-3">{{ art.summary }}</p>
             </div>
           </div>
 
           <div class="p-5 pt-0 flex items-center gap-2 border-t border-slate-50 mt-4">
-            <span class="w-4 h-4 rounded-full bg-emerald-700 flex items-center justify-center text-[8px] text-white font-bold">✓</span>
+            <span class="w-4 h-4 rounded-full bg-indigo-700 flex items-center justify-center text-[8px] text-white font-bold">✓</span>
             <span class="text-[10px] text-slate-400 font-semibold">{{ art.author }}</span>
           </div>
         </div>
@@ -198,14 +198,14 @@ const closeStoryModal = () => {
 
     <!-- HelpFund Voices: Christy Wong Banner -->
     <section class="max-w-7xl mx-auto px-4 py-12">
-      <div class="bg-[#0f2e24] rounded-3xl overflow-hidden text-white grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+      <div class="bg-[#312e81] rounded-3xl overflow-hidden text-white grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
         <div class="p-8 lg:p-12 text-left">
-          <span class="text-emerald-400 font-extrabold text-[10px] uppercase tracking-wider block mb-3">HelpFund Voices</span>
+          <span class="text-indigo-400 font-extrabold text-[10px] uppercase tracking-wider block mb-3">HelpFund Voices</span>
           <h2 class="text-3xl font-black mb-4 leading-tight">Meet Christy Wong</h2>
           <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mb-6">
             Animals have always been a big part of life for Christy Wong and her family. However, they never imagined that they would someday be operating an animal rescue farm. Through targeted community fundraising, she managed to secure land shelter structures and local veterinarian assistance.
           </p>
-          <button @click="openStory('Meet Christy Wong', 'Animals have always been a big part of life for Christy Wong and her family. However, they never imagined that they would someday be operating an animal rescue farm. Through targeted community fundraising, she managed to secure land shelter structures and local veterinarian assistance.')" class="bg-emerald-400 hover:bg-emerald-5050 text-slate-900 font-bold px-6 py-3 rounded-xl text-xs transition-colors cursor-pointer">
+          <button @click="openStory('Meet Christy Wong', 'Animals have always been a big part of life for Christy Wong and her family. However, they never imagined that they would someday be operating an animal rescue farm. Through targeted community fundraising, she managed to secure land shelter structures and local veterinarian assistance.')" class="bg-indigo-400 hover:bg-indigo-5050 text-slate-900 font-bold px-6 py-3 rounded-xl text-xs transition-colors cursor-pointer">
             Read more
           </button>
         </div>
@@ -215,17 +215,17 @@ const closeStoryModal = () => {
       </div>
     </section>
 
-    <!-- HelpFund Giving Guarantee Banner -->
+    <!-- HelpFund Donor Promise Banner -->
     <section class="max-w-7xl mx-auto px-4 py-8">
       <div class="bg-amber-50 rounded-3xl border border-amber-100 p-8 flex flex-col md:flex-row md:items-center justify-between gap-6 text-left">
         <div class="max-w-2xl">
           <span class="text-amber-800 font-extrabold text-[10px] uppercase tracking-wider block mb-1">Donor Protection</span>
-          <h3 class="text-xl font-bold text-slate-900 mb-2">You're covered by the HelpFund Giving Guarantee</h3>
+          <h3 class="text-xl font-bold text-slate-900 mb-2">You're covered by the HelpFund Donor Promise</h3>
           <p class="text-slate-600 text-xs leading-relaxed">
             We believe it's our responsibility to protect your kindness—by protecting your donation. In the rare event that something is mismanaged, we work to redirect donations or issue full refunds. Donate with peace of mind.
           </p>
         </div>
-        <button @click="openStory('HelpFund Giving Guarantee', 'We protect your donation. In the rare event that misuse or misrepresentation occurs, we work to redirect donations or issue full refunds.')" class="bg-amber-600 hover:bg-amber-700 text-white font-bold px-6 py-3.5 rounded-xl text-xs transition-colors cursor-pointer whitespace-nowrap">
+        <button @click="openStory('HelpFund Donor Promise', 'We protect your donation. In the rare event that misuse or misrepresentation occurs, we work to redirect donations or issue full refunds.')" class="bg-amber-600 hover:bg-amber-700 text-white font-bold px-6 py-3.5 rounded-xl text-xs transition-colors cursor-pointer whitespace-nowrap">
           Learn more
         </button>
       </div>
@@ -269,7 +269,7 @@ const closeStoryModal = () => {
         <p class="text-slate-500 text-sm leading-relaxed mb-6">
           {{ storyContent.text }}
         </p>
-        <div class="p-4 bg-emerald-50 rounded-xl text-emerald-800 text-xs font-semibold">
+        <div class="p-4 bg-indigo-50 rounded-xl text-indigo-800 text-xs font-semibold">
           💡 This is a simulated article/story view for the Supporter Space page.
         </div>
         <button @click="closeStoryModal" class="mt-6 w-full bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold py-3 rounded-xl transition-all cursor-pointer text-center">
