@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref, computed } from 'vue'
+import { ref, computed, onMounted } from 'vue'
 import { useLandingStore } from '../../landing/stores'
 import { storeToRefs } from 'pinia'
 import NavHeader from '../../landing/components/NavHeader.vue'
@@ -8,6 +8,10 @@ import MakeADonation from '../components/MakeADonation.vue'
 
 const store = useLandingStore()
 const { categories, searchQuery, selectedCategory, filteredFundraisers } = storeToRefs(store)
+
+onMounted(() => {
+  store.fetchLiveCampaigns()
+})
 
 const navHeaderRef = ref<any>(null)
 const closeDropdowns = () => {
