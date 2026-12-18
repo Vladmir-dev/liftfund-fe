@@ -28,7 +28,7 @@ jobs:
       - name: Build
         run: yarn build
         env:
-          VITE_API_BASE_URL: https://api.helpfunde.com
+          VITE_API_BASE_URL: https://api.liftfunde.com
 
       - name: Deploy dist to Contabo
         uses: burnett01/rsync-deployments@7.0.1
