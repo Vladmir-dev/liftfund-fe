@@ -1,11 +1,13 @@
 <script setup lang="ts">
 import { ref, computed, onMounted } from 'vue'
+import { useRouter } from 'vue-router'
 import { useLandingStore } from '../../landing/stores'
 import { storeToRefs } from 'pinia'
 import NavHeader from '../../landing/components/NavHeader.vue'
 import MainFooter from '../../landing/components/MainFooter.vue'
 import MakeADonation from '../components/MakeADonation.vue'
 
+const router = useRouter()
 const store = useLandingStore()
 const { categories, searchQuery, selectedCategory, filteredFundraisers } = storeToRefs(store)
 
@@ -27,6 +29,10 @@ const activeFundraiser = computed(() => {
 
 const openDonateModal = (id: string) => {
   activeFundraiserId.value = id
+}
+
+const openCampaign = (id: string) => {
+  router.push(`/campaign/${id}`)
 }
 
 const getProgressPercent = (raised: number, target: number) => {
@@ -105,7 +111,7 @@ const getProgressPercent = (raised: number, target: number) => {
 
       <!-- Fundraiser Grid -->
       <div v-if="filteredFundraisers.length > 0" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        <div v-for="fund in filteredFundraisers" :key="fund.id" class="flex flex-col bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm hover:shadow-lg transition-all group">
+        <div v-for="fund in filteredFundraisers" :key="fund.id" @click="openCampaign(fund.id)" class="flex flex-col bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm hover:shadow-lg transition-all group cursor-pointer">
           <div class="aspect-video relative overflow-hidden bg-slate-100">
             <img :src="fund.imageUrl" class="w-full h-full object-cover group-hover:scale-103 transition-all duration-300" />
             <span class="absolute top-3 left-3 bg-white/95 backdrop-blur-sm text-[#312e81] text-[10px] font-black uppercase px-2.5 py-1 rounded-full border border-[#a5b4fc] shadow-sm">
@@ -128,7 +134,7 @@ const getProgressPercent = (raised: number, target: number) => {
                 <div class="h-full bg-[#4f46e5] rounded-full" :style="{ width: getProgressPercent(fund.raisedAmount, fund.targetAmount) + '%' }"></div>
               </div>
 
-              <button @click="openDonateModal(fund.id)" class="w-full mt-4 bg-[#e0e7ff] hover:bg-[#312e81] hover:text-white text-[#312e81] text-xs font-bold py-2.5 rounded-xl transition-all border border-[#c7d2fe] hover:border-[#312e81] cursor-pointer text-center">
+              <button @click.stop="openDonateModal(fund.id)" class="w-full mt-4 bg-[#e0e7ff] hover:bg-[#312e81] hover:text-white text-[#312e81] text-xs font-bold py-2.5 rounded-xl transition-all border border-[#c7d2fe] hover:border-[#312e81] cursor-pointer text-center">
                 Donate Now
               </button>
             </div>
